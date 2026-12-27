@@ -14,9 +14,6 @@ Chennai, Tamil Nadu, India · Open to Lead / Staff / Senior Engineering Roles
 ## Career Highlights
 - **10 years** in fintech engineering (`toCode.ai`, Jan 2017 – Present) — progressed from Full Stack Developer to **Lead Technologist**
 - **600,000+ banking customers** onboarded via **Digid** (Video KYC & Digital Onboarding) with **99.9% AWS uptime** and **~30%** estimated fraud reduction
-- **AI/ML in production:** MTCNN + InceptionResNetV1, MMOCR + DocTR, DenseNet121 + SE-ResNeXt50, YOLOv5 + CycleGAN
-- **Core banking & security:** Finacle APIs (CRM, CORE, SVS), FastAPI + SOAP (Zeep), LDAP, 2FA, E2E encryption, granular RBAC
-- **Independent product lab:** Built 8 live web apps under [ezsnapps.in](https://ezsnapps.in) (Bookkeeping, OCR, Appointment, PDF Editor, Scriptwriter, Fitness, Quiz, News)
 
 ## Technical Stack
 - **Backend & Systems:** Python, FastAPI, Django, Flask, SQLModel, PHP, CodeIgniter, Go, Rust
