@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" fill="none">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="#101014" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#f2f1ee"/>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <path d="M24 40V24H40M760 24H776V40M776 460V476H760M40 476H24V460" stroke="#101014" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <rect x="44" y="38" width="10" height="10" fill="#e8204f"/>
+  <text x="64" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#101014">FIG 05 // CLIENT-SIDE PDF WORKBENCH</text>
+  <text x="756" y="47" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#e8204f">100% LOCAL</text>
+  <line x1="44" y1="62" x2="756" y2="62" stroke="#101014" stroke-opacity="0.16"/>
+
+  <!-- Stacked PDF pages -->
+  <rect x="116" y="132" width="230" height="284" fill="#e9e8e4" stroke="#101014" stroke-width="1.2"/>
+  <rect x="86" y="114" width="230" height="284" fill="#f2f1ee" stroke="#101014" stroke-width="1.2"/>
+  <rect x="56" y="96" width="256" height="312" fill="#faf9f7" stroke="#101014" stroke-width="1.5"/>
+  <rect x="56" y="96" width="256" height="34" fill="#101014"/>
+  <text x="72" y="117" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" letter-spacing="1" fill="#f2f1ee">CONTRACT.PDF</text>
+  <rect x="268" y="104" width="32" height="18" fill="#e8204f"/>
+  <text x="284" y="117" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="700" fill="#fff">P1</text>
+
+  <!-- Abstract text lines + crimson highlight bar -->
+  <rect x="76" y="154" width="180" height="10" fill="#101014"/>
+  <rect x="76" y="176" width="212" height="7" fill="#101014" fill-opacity="0.3"/>
+  <rect x="76" y="194" width="194" height="7" fill="#101014" fill-opacity="0.3"/>
+  <!-- Highlighted clause -->
+  <rect x="72" y="216" width="220" height="28" fill="#e8204f" fill-opacity="0.16"/>
+  <rect x="72" y="216" width="4" height="28" fill="#e8204f"/>
+  <rect x="86" y="226" width="176" height="8" fill="#e8204f"/>
+
+  <rect x="76" y="264" width="210" height="7" fill="#101014" fill-opacity="0.25"/>
+  <rect x="76" y="282" width="160" height="7" fill="#101014" fill-opacity="0.25"/>
+
+  <!-- Signature box -->
+  <rect x="76" y="318" width="212" height="68" fill="#f2f1ee" stroke="#101014" stroke-dasharray="4 3"/>
+  <path d="M96 364 C112 332, 126 376, 144 346 C158 326, 168 370, 192 348 C210 334, 224 360, 260 352" stroke="#e8204f" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <text x="86" y="334" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" letter-spacing="1" fill="#101014" fill-opacity="0.5">E-SIGNATURE</text>
+
+  <!-- Right Toolbar & Feature Matrix -->
+  <g>
+    <rect x="390" y="96" width="358" height="66" fill="#faf9f7" stroke="#101014" stroke-width="1.4"/>
+    <text x="412" y="125" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#101014">01  EDIT &amp; ANNOTATE</text>
+    <text x="412" y="145" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#101014" fill-opacity="0.55">TEXT · HIGHLIGHT · REDACT · DRAW</text>
+    <rect x="720" y="96" width="28" height="66" fill="#e8204f"/>
+
+    <rect x="390" y="178" width="358" height="66" fill="#faf9f7" stroke="#101014" stroke-width="1.4"/>
+    <text x="412" y="207" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#101014">02  MERGE, SPLIT &amp; REORDER</text>
+    <text x="412" y="227" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#101014" fill-opacity="0.55">DRAG-AND-DROP PAGE ORGANIZER</text>
+
+    <rect x="390" y="260" width="358" height="66" fill="#faf9f7" stroke="#101014" stroke-width="1.4"/>
+    <text x="412" y="289" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#101014">03  COMPRESS &amp; CONVERT</text>
+    <text x="412" y="309" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#101014" fill-opacity="0.55">DOCX · XLSX · PNG · JPG</text>
+
+    <rect x="390" y="342" width="358" height="66" fill="#101014"/>
+    <text x="412" y="371" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#f2f1ee">ZERO REMOTE UPLOADS</text>
+    <text x="412" y="391" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#f2f1ee" fill-opacity="0.65">ALL PROCESSING IN BROWSER MEMORY</text>
+    <!-- Lock icon -->
+    <rect x="698" y="370" width="24" height="18" stroke="#e8204f" stroke-width="2" fill="none"/>
+    <path d="M703 370V364C703 360 706 357 710 357C714 357 717 360 717 364V370" stroke="#e8204f" stroke-width="2" fill="none"/>
+  </g>
+
+  <line x1="44" y1="438" x2="756" y2="438" stroke="#101014" stroke-opacity="0.16"/>
+  <text x="44" y="460" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#101014" fill-opacity="0.5">0 MB DESKTOP DOWNLOAD · NO WATERMARKS</text>
+  <text x="756" y="460" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#e8204f">PDF.EZSNAPPS.IN</text>
+</svg>

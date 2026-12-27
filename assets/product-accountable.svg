@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" fill="none">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="#101014" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#f2f1ee"/>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <path d="M24 40V24H40M760 24H776V40M776 460V476H760M40 476H24V460" stroke="#101014" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <rect x="44" y="38" width="10" height="10" fill="#3568c9"/>
+  <text x="64" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#101014">E04 // ACCOUNTABLE — SME FINANCIAL SUITE</text>
+  <text x="756" y="47" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#3568c9">90+ HRS SAVED</text>
+  <line x1="44" y1="62" x2="756" y2="62" stroke="#101014" stroke-opacity="0.16"/>
+
+  <!-- Top 2x2 ERP Modules Grid -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <rect x="52" y="96" width="218" height="92" fill="#faf9f7" stroke="#101014" stroke-width="1.4"/>
+    <rect x="52" y="96" width="218" height="6" fill="#3568c9"/>
+    <text x="72" y="132" font-size="11" font-weight="700" fill="#101014">INVENTORY</text>
+    <text x="72" y="154" font-size="9.5" fill="#101014" fill-opacity="0.58">STOCK · QUOTES · BILLS</text>
+    <text x="72" y="172" font-size="9" fill="#3568c9">REAL-TIME SYNC</text>
+
+    <rect x="291" y="96" width="218" height="92" fill="#faf9f7" stroke="#101014" stroke-width="1.4"/>
+    <rect x="291" y="96" width="218" height="6" fill="#101014"/>
+    <text x="311" y="132" font-size="11" font-weight="700" fill="#101014">INVOICING &amp; PAYROLL</text>
+    <text x="311" y="154" font-size="9.5" fill="#101014" fill-opacity="0.58">EXPENSES · TAX CALC</text>
+    <text x="311" y="172" font-size="9" fill="#101014" fill-opacity="0.5">ONE-CLICK EXPORTS</text>
+
+    <rect x="530" y="96" width="218" height="92" fill="#3568c9"/>
+    <text x="550" y="132" font-size="11" font-weight="700" fill="#fff">GST &amp; E-WAYBILL</text>
+    <text x="550" y="154" font-size="9.5" fill="#fff" fill-opacity="0.82">DIRECT API COMPLIANCE</text>
+    <text x="550" y="174" font-size="12" font-weight="700" fill="#fff">90+ HRS SAVED</text>
+  </g>
+
+  <!-- Bottom: RBAC Permission Matrix -->
+  <rect x="52" y="212" width="457" height="198" fill="#faf9f7" stroke="#101014" stroke-width="1.4"/>
+  <rect x="52" y="212" width="457" height="36" fill="#101014"/>
+  <text x="72" y="235" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1" fill="#f2f1ee">ROLE-BASED ACCESS CONTROL (RBAC)</text>
+  <!-- Matrix rows -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">
+    <text x="72" y="278" fill="#101014" font-weight="700">GROUP</text>
+    <text x="210" y="278" fill="#101014" font-weight="700">SCREEN</text>
+    <text x="314" y="278" fill="#101014" font-weight="700">ACTION</text>
+    <text x="418" y="278" fill="#101014" font-weight="700">PROCESS</text>
+    <line x1="72" y1="290" x2="488" y2="290" stroke="#101014" stroke-opacity="0.18"/>
+
+    <text x="72" y="318" fill="#101014">ADMIN</text>
+    <rect x="210" y="306" width="54" height="16" fill="#3568c9"/><rect x="314" y="306" width="54" height="16" fill="#3568c9"/><rect x="418" y="306" width="54" height="16" fill="#3568c9"/>
+
+    <text x="72" y="352" fill="#101014">FINANCE</text>
+    <rect x="210" y="340" width="54" height="16" fill="#3568c9"/><rect x="314" y="340" width="54" height="16" fill="#3568c9"/><rect x="418" y="340" width="54" height="16" fill="#e9e8e4" stroke="#101014"/>
+
+    <text x="72" y="386" fill="#101014">STAFF</text>
+    <rect x="210" y="374" width="54" height="16" fill="#3568c9"/><rect x="314" y="374" width="54" height="16" fill="#e9e8e4" stroke="#101014"/><rect x="418" y="374" width="54" height="16" fill="#e9e8e4" stroke="#101014"/>
+  </g>
+
+  <!-- Right bottom: Stack -->
+  <rect x="530" y="212" width="218" height="198" fill="#101014"/>
+  <rect x="530" y="212" width="218" height="6" fill="#3568c9"/>
+  <text x="550" y="248" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.2" fill="#7aa8ff">SME STACK</text>
+  <text x="550" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#f2f1ee">PHP · CodeIgniter</text>
+  <text x="550" y="312" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#f2f1ee">MySQL · JavaScript</text>
+  <text x="550" y="338" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#f2f1ee" fill-opacity="0.72">jQuery · HTML5 · CSS3</text>
+  <line x1="550" y1="360" x2="728" y2="360" stroke="#f2f1ee" stroke-opacity="0.2"/>
+  <text x="550" y="384" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1" fill="#f2f1ee" fill-opacity="0.6">2017 — 2019 · SR DEV</text>
+
+  <line x1="44" y1="438" x2="756" y2="438" stroke="#101014" stroke-opacity="0.16"/>
+  <text x="44" y="460" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#101014" fill-opacity="0.5">TAX AUTOMATION · PAYROLL · ACCESS CONTROL</text>
+  <text x="756" y="460" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#3568c9">TOCODE.AI</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" fill="none">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="#101014" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#f2f1ee"/>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <path d="M24 40V24H40M760 24H776V40M776 460V476H760M40 476H24V460" stroke="#101014" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <rect x="44" y="38" width="10" height="10" fill="#059669"/>
+  <text x="64" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#101014">FIG 08 // INTERACTIVE QUIZ &amp; CERTS</text>
+  <text x="756" y="47" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#059669">92% COMPLETION</text>
+  <line x1="44" y1="62" x2="756" y2="62" stroke="#101014" stroke-opacity="0.16"/>
+
+  <!-- Left: Assessment card -->
+  <rect x="54" y="96" width="388" height="316" fill="#faf9f7" stroke="#101014" stroke-width="1.4"/>
+  <rect x="54" y="96" width="388" height="38" fill="#101014"/>
+  <text x="74" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1" fill="#f2f1ee">QUESTION 04 / 10</text>
+  <text x="422" y="120" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#34d399">TIMER 02:14</text>
+  <!-- Progress bar -->
+  <rect x="54" y="134" width="388" height="6" fill="#e9e8e4"/>
+  <rect x="54" y="134" width="236" height="6" fill="#059669"/>
+
+  <rect x="76" y="160" width="286" height="10" fill="#101014"/>
+  <rect x="76" y="178" width="210" height="8" fill="#101014" fill-opacity="0.3"/>
+
+  <!-- Options -->
+  <rect x="76" y="210" width="344" height="44" fill="#f2f1ee" stroke="#101014" stroke-width="1"/>
+  <rect x="92" y="224" width="16" height="16" stroke="#101014" stroke-width="1.5"/>
+  <rect x="122" y="228" width="180" height="8" fill="#101014" fill-opacity="0.45"/>
+
+  <rect x="76" y="266" width="344" height="44" fill="#059669"/>
+  <rect x="92" y="280" width="16" height="16" fill="#fff"/>
+  <path d="M95 288L99 292L105 284" stroke="#059669" stroke-width="2.2" fill="none"/>
+  <rect x="122" y="284" width="210" height="8" fill="#fff"/>
+
+  <rect x="76" y="322" width="344" height="44" fill="#f2f1ee" stroke="#101014" stroke-width="1"/>
+  <rect x="92" y="336" width="16" height="16" stroke="#101014" stroke-width="1.5"/>
+  <rect x="122" y="340" width="144" height="8" fill="#101014" fill-opacity="0.45"/>
+
+  <!-- Right: Verifiable QR Certificate -->
+  <rect x="472" y="96" width="276" height="316" fill="#faf9f7" stroke="#101014" stroke-width="1.5"/>
+  <rect x="484" y="108" width="252" height="292" stroke="#059669" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="610" y="146" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" letter-spacing="1.8" fill="#059669">VERIFIED CERTIFICATE</text>
+  <rect x="530" y="168" width="160" height="10" fill="#101014"/>
+  <rect x="556" y="188" width="108" height="6" fill="#101014" fill-opacity="0.35"/>
+
+  <!-- Geometric QR mark -->
+  <rect x="562" y="218" width="96" height="96" fill="#f2f1ee" stroke="#101014" stroke-width="1.5"/>
+  <g fill="#101014">
+    <rect x="572" y="228" width="24" height="24"/><rect x="577" y="233" width="14" height="14" fill="#f2f1ee"/><rect x="581" y="237" width="6" height="6"/>
+    <rect x="624" y="228" width="24" height="24"/><rect x="629" y="233" width="14" height="14" fill="#f2f1ee"/><rect x="633" y="237" width="6" height="6"/>
+    <rect x="572" y="280" width="24" height="24"/><rect x="577" y="285" width="14" height="14" fill="#f2f1ee"/><rect x="581" y="289" width="6" height="6"/>
+    <rect x="604" y="234" width="10" height="10"/><rect x="604" y="256" width="12" height="12" fill="#059669"/>
+    <rect x="624" y="264" width="10" height="10"/><rect x="638" y="280" width="10" height="10"/>
+    <rect x="610" y="288" width="16" height="10"/><rect x="634" y="294" width="14" height="10"/>
+  </g>
+
+  <rect x="516" y="340" width="188" height="36" fill="#101014"/>
+  <text x="610" y="362" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#f2f1ee">QR · AUTO-ISSUED PDF</text>
+
+  <line x1="44" y1="438" x2="756" y2="438" stroke="#101014" stroke-opacity="0.16"/>
+  <text x="44" y="460" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#101014" fill-opacity="0.5">LATEX &amp; CODE · TAB INTEGRITY · SAVE 15H/WK</text>
+  <text x="756" y="460" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#059669">QUIZ.EZSNAPPS.IN</text>
+</svg>

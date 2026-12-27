@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" fill="none">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="#101014" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#f2f1ee"/>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <!-- Outer crop marks -->
+  <path d="M24 40V24H40M760 24H776V40M776 460V476H760M40 476H24V460" stroke="#101014" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Top eyebrow -->
+  <rect x="44" y="38" width="10" height="10" fill="#e8204f"/>
+  <text x="64" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#101014">FIG 01 // EZSNAPPS ECOSYSTEM HUB</text>
+  <text x="756" y="47" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#101014" fill-opacity="0.45">8 APPS · 1 CORE</text>
+  <line x1="44" y1="62" x2="756" y2="62" stroke="#101014" stroke-opacity="0.16"/>
+
+  <!-- Left 4 app nodes -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1">
+    <rect x="52" y="102" width="196" height="62" fill="#faf9f7" stroke="#101014" stroke-width="1.2"/>
+    <rect x="52" y="102" width="6" height="62" fill="#4f46e5"/>
+    <text x="70" y="128" fill="#101014">02 BOOKKEEPING</text>
+    <text x="70" y="148" font-size="9.5" font-weight="400" fill="#101014" fill-opacity="0.5">INVOICES · TAX · P&amp;L</text>
+
+    <rect x="52" y="182" width="196" height="62" fill="#faf9f7" stroke="#101014" stroke-width="1.2"/>
+    <rect x="52" y="182" width="6" height="62" fill="#0ea5e9"/>
+    <text x="70" y="208" fill="#101014">03 OCR ENGINE</text>
+    <text x="70" y="228" font-size="9.5" font-weight="400" fill="#101014" fill-opacity="0.5">MRZ · INVOICE · API</text>
+
+    <rect x="52" y="262" width="196" height="62" fill="#faf9f7" stroke="#101014" stroke-width="1.2"/>
+    <rect x="52" y="262" width="6" height="62" fill="#3568c9"/>
+    <text x="70" y="288" fill="#101014">04 APPOINTMENT</text>
+    <text x="70" y="308" font-size="9.5" font-weight="400" fill="#101014" fill-opacity="0.5">BOOKING · GCAL SYNC</text>
+
+    <rect x="52" y="342" width="196" height="62" fill="#faf9f7" stroke="#101014" stroke-width="1.2"/>
+    <rect x="52" y="342" width="6" height="62" fill="#e8204f"/>
+    <text x="70" y="368" fill="#101014">05 PDF EDITOR</text>
+    <text x="70" y="388" font-size="9.5" font-weight="400" fill="#101014" fill-opacity="0.5">LOCAL · E-SIGN · MERGE</text>
+  </g>
+
+  <!-- Right 4 app nodes -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1">
+    <rect x="552" y="102" width="196" height="62" fill="#faf9f7" stroke="#101014" stroke-width="1.2"/>
+    <rect x="742" y="102" width="6" height="62" fill="#d97700"/>
+    <text x="568" y="128" fill="#101014">06 SCRIPTWRITER</text>
+    <text x="568" y="148" font-size="9.5" font-weight="400" fill="#101014" fill-opacity="0.5">AI SCENES · PDF / MD</text>
+
+    <rect x="552" y="182" width="196" height="62" fill="#faf9f7" stroke="#101014" stroke-width="1.2"/>
+    <rect x="742" y="182" width="6" height="62" fill="#00a873"/>
+    <text x="568" y="208" fill="#101014">07 FITNESS</text>
+    <text x="568" y="228" font-size="9.5" font-weight="400" fill="#101014" fill-opacity="0.5">PLANS · HIIT · LOGS</text>
+
+    <rect x="552" y="262" width="196" height="62" fill="#faf9f7" stroke="#101014" stroke-width="1.2"/>
+    <rect x="742" y="262" width="6" height="62" fill="#059669"/>
+    <text x="568" y="288" fill="#101014">08 QUIZ</text>
+    <text x="568" y="308" font-size="9.5" font-weight="400" fill="#101014" fill-opacity="0.5">EXAMS · QR CERTS</text>
+
+    <rect x="552" y="342" width="196" height="62" fill="#faf9f7" stroke="#101014" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <rect x="742" y="342" width="6" height="62" fill="#9d4cff"/>
+    <text x="568" y="368" fill="#101014">09 NEWS</text>
+    <text x="568" y="388" font-size="9.5" font-weight="400" fill="#101014" fill-opacity="0.5">AI BRIEFS · SOON</text>
+  </g>
+
+  <!-- Connector lines -->
+  <g stroke="#101014" stroke-opacity="0.38" stroke-width="1.2">
+    <path d="M248 133H286V228H310"/>
+    <path d="M248 213H310"/>
+    <path d="M248 293H310"/>
+    <path d="M248 373H286V278H310"/>
+    <path d="M552 133H514V228H490"/>
+    <path d="M552 213H490"/>
+    <path d="M552 293H490"/>
+    <path d="M552 373H514V278H490"/>
+  </g>
+
+  <!-- Central Hub Module -->
+  <rect x="310" y="158" width="180" height="190" fill="#101014"/>
+  <rect x="310" y="158" width="180" height="6" fill="#e8204f"/>
+  <text x="400" y="210" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2" fill="#e8204f">CORE REGISTRY</text>
+  <text x="400" y="246" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.5" fill="#f2f1ee">ezsnapps</text>
+  <line x1="336" y1="264" x2="464" y2="264" stroke="#f2f1ee" stroke-opacity="0.2"/>
+  <text x="400" y="288" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#f2f1ee" fill-opacity="0.72">VUE 3 · TS · VITE</text>
+  <text x="400" y="308" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#f2f1ee" fill-opacity="0.72">SEO · VITEST · SPA</text>
+  <rect x="360" y="322" width="80" height="12" fill="#e8204f"/>
+
+  <!-- Bottom status strip -->
+  <line x1="44" y1="438" x2="756" y2="438" stroke="#101014" stroke-opacity="0.16"/>
+  <text x="44" y="460" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#101014" fill-opacity="0.5">SINGLE CODEBASE · ZERO DUPLICATION</text>
+  <text x="756" y="460" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#e8204f">EZSNAPPS.IN</text>
+</svg>

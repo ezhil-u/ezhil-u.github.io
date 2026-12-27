@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ezhilarasan Udayakumar — Lead Technologist · Fintech &amp; AI Systems (10 Yrs)</title>
+  <meta
+    name="description"
+    content="Portfolio of Ezhilarasan Udayakumar, Lead Technologist at toCode.ai with 10 years building AI-powered fintech platforms (600,000+ banking customers, Finacle APIs, Video KYC) and the ezsnapps suite."
+  >
+  <meta name="author" content="Ezhilarasan Udayakumar">
+  <meta name="theme-color" content="#f2f1ee">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+
+  <!-- OpenGraph -->
+  <meta property="og:title" content="Ezhilarasan Udayakumar — Lead Technologist (10 Years Fintech &amp; AI)">
+  <meta
+    property="og:description"
+    content="Architecting AI-powered banking platforms scaled to 600,000+ customers (99.9% AWS uptime, ~30% fraud reduction) plus 8 independent web products under ezsnapps."
+  >
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/product-digid.svg">
+
+  <!-- Fonts: Archivo (wide geometric display), Inter (clean body), Geist Mono (technical UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Geist+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="styles.css">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('ezsn-portfolio-theme');
+        var preferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', saved || preferred);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Sticky Architectural Navigation Bar -->
+  <header class="topbar" id="top">
+    <div class="topbar-inner">
+      <a href="#profile" class="topbar-cell topbar-brand" aria-label="Ezhilarasan Udayakumar home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="2" width="20" height="20" stroke="currentColor" stroke-width="2.2"/>
+            <path d="M7 7.5H17M7 12H14.5M7 16.5H17" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/>
+          </svg>
+        </span>
+        <span class="brand-wordmark mono">EZHIL.U</span>
+      </a>
+
+      <nav class="topbar-nav" aria-label="Primary navigation">
+        <a href="#profile" class="nav-link mono" data-nav-section="profile">PROFILE</a>
+        <a href="#enterprise" class="nav-link nav-badge mono" data-nav-section="enterprise">WORK</a>
+        <a href="#highlights" class="nav-link mono" data-nav-section="highlights">STRENGTHS</a>
+        <a href="#projects" class="nav-link mono" data-nav-section="projects">EZSNAPPS</a>
+        <a href="#stack" class="nav-link mono" data-nav-section="stack">STACK</a>
+        <a href="#experience" class="nav-link mono" data-nav-section="experience">CAREER</a>
+        <a href="#contact" class="nav-link mono" data-nav-section="contact">CONTACT</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="topbar-social-group" aria-label="External profiles">
+          <a href="https://github.com/ezhil-u" target="_blank" rel="noopener noreferrer" class="topbar-icon-btn" aria-label="GitHub ezhil-u" title="GitHub · ezhil-u">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.69-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/ezhil-u/" target="_blank" rel="noopener noreferrer" class="topbar-icon-btn" aria-label="LinkedIn ezhil-u" title="LinkedIn · ezhil-u">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/>
+            </svg>
+          </a>
+          <a href="https://leetcode.com/u/ezhil-u/" target="_blank" rel="noopener noreferrer" class="topbar-icon-btn" aria-label="LeetCode ezhil-u" title="LeetCode · ezhil-u">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/>
+            </svg>
+          </a>
+        </div>
+
+        <button type="button" class="topbar-icon-btn" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false" title="Switch theme (Light / Dark)">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/>
+          </svg>
+        </button>
+
+        <button type="button" class="topbar-cta mono" id="print-cv-top" title="Print or save as PDF resume">
+          SAVE CV
+        </button>
+
+        <button type="button" class="topbar-menu-btn mono" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+          MENU
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#profile" class="mono">01 / PROFILE</a>
+      <a href="#enterprise" class="mono">02 / ENTERPRISE WORK</a>
+      <a href="#highlights" class="mono">03 / LEADERSHIP &amp; STRENGTHS</a>
+      <a href="#projects" class="mono">04 / EZSNAPPS LAB</a>
+      <a href="#stack" class="mono">05 / TECHNICAL STACK</a>
+      <a href="#experience" class="mono">06 / CAREER &amp; EDUCATION</a>
+      <a href="#contact" class="mono">07 / CONTACT</a>
+    </div>
+  </header>
+
+  <!-- Architectural Shell with Exposed Left & Right Margin Rails -->
+  <div class="page-frame">
+    <div class="rail rail-left" aria-hidden="true"></div>
+    <div class="rail rail-right" aria-hidden="true"></div>
+
+    <main id="main-content" class="frame-main">
+
+      <!-- 01 / PROFILE (HERO) -->
+      <section id="profile" class="band section-hero" data-section="profile" aria-labelledby="hero-title">
+        <div class="section-bar">
+          <span class="mono section-index">01 / PROFILE</span>
+          <span class="mono section-meta">
+            <span class="status-dot" aria-hidden="true"></span>
+            OPEN TO LEAD / STAFF ROLES · CHENNAI, IN
+          </span>
+        </div>
+
+        <div class="hero-content reveal">
+          <figure class="portrait-frame">
+            <div class="portrait-mat">
+              <img
+                src="assets/profile.jpg"
+                alt="Portrait photo of Ezhilarasan Udayakumar"
+                width="176"
+                height="176"
+                loading="eager"
+              >
+            </div>
+            <figcaption class="portrait-caption mono">
+              <span class="portrait-status-dot" aria-hidden="true"></span>
+              <span>CHENNAI · OPEN TO WORK</span>
+            </figcaption>
+          </figure>
+
+          <div class="hero-eyebrow">
+            <span class="index-badge index-badge--accent mono">10</span>
+            <span class="mono hero-eyebrow-text">YEARS EXPERIENCE · <strong>LEAD TECHNOLOGIST</strong></span>
+          </div>
+
+          <h1 id="hero-title" class="hero-title">
+            Ezhilarasan Udayakumar
+            <span class="hero-name-sub">
+              Building <span class="text-accent">AI &amp; Fintech</span> systems at scale.
+            </span>
+          </h1>
+
+          <p class="hero-lead">
+            Lead Technologist at <strong>toCode.ai</strong> (Jan 2017 – Present). I architect secure,
+            high-availability banking platforms — serving <strong>600,000+ customers</strong> with
+            <strong>99.9% uptime</strong> — and build focused web apps under
+            <a href="#projects" class="inline-link">ezsnapps</a>.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#enterprise" class="btn btn-primary mono">
+              VIEW WORK <span aria-hidden="true">↓</span>
+            </a>
+            <button type="button" class="btn btn-secondary mono" id="print-cv-hero">
+              SAVE CV PDF
+            </button>
+            <div class="btn-joined-group" aria-label="Quick profile links">
+              <a href="https://www.linkedin.com/in/ezhil-u/" target="_blank" rel="noopener noreferrer" class="btn-joined-cell mono" title="LinkedIn · ezhil-u">LINKEDIN ↗</a>
+              <a href="https://github.com/ezhil-u" target="_blank" rel="noopener noreferrer" class="btn-joined-cell mono" title="GitHub · ezhil-u">GITHUB ↗</a>
+              <a href="https://leetcode.com/u/ezhil-u/" target="_blank" rel="noopener noreferrer" class="btn-joined-cell mono" title="LeetCode · ezhil-u">LEETCODE ↗</a>
+            </div>
+          </div>
+
+          <p class="hero-contact-inline">
+            <a href="tel:+918489520653">+91 8489520653</a>
+            <span aria-hidden="true">·</span>
+            <a href="mailto:nec0914014@gmail.com">nec0914014@gmail.com</a>
+          </p>
+        </div>
+
+        <!-- Executive KPI Strip -->
+        <div class="kpi-grid" id="kpi-grid" aria-label="Key career impact metrics"></div>
+      </section>
+
+      <!-- 02 / ENTERPRISE WORK ("Production systems at scale.") -->
+      <section id="enterprise" class="band" data-section="enterprise" aria-labelledby="enterprise-title">
+        <div class="section-bar">
+          <span class="mono section-index">02 / ENTERPRISE WORK</span>
+          <span class="mono section-meta">TOCODE.AI · 2017 — PRESENT · 04 SYSTEMS</span>
+        </div>
+
+        <div class="section-heading-band reveal">
+          <h2 id="enterprise-title" class="section-title">
+            Production systems at <span class="text-accent">scale</span>.
+          </h2>
+          <p class="section-subtitle">
+            Core fintech, AI verification, omni-channel automation, and SME compliance platforms engineered and shipped in production.
+          </p>
+        </div>
+
+        <div class="enterprise-grid" id="enterprise-grid"></div>
+      </section>
+
+      <!-- 03 / LEADERSHIP & STRENGTHS ("How I architect & lead.") -->
+      <section id="highlights" class="band" data-section="highlights" aria-labelledby="highlights-title">
+        <div class="section-bar">
+          <span class="mono section-index">03 / STRENGTHS</span>
+          <span class="mono section-meta">ARCHITECTURE &amp; LEADERSHIP · 06</span>
+        </div>
+
+        <div class="section-heading-band reveal">
+          <h2 id="highlights-title" class="section-title">
+            How I <span class="text-accent">architect</span> &amp; lead.
+          </h2>
+          <p class="section-subtitle">
+            A decade of solving hard production problems across regulated banking APIs, computer vision, cloud reliability, and team ownership.
+          </p>
+        </div>
+
+        <div class="highlights-grid" id="highlights-grid"></div>
+      </section>
+
+      <!-- 04 / EZSNAPPS SUITE ("Independent product lab.") -->
+      <section id="projects" class="band" data-section="projects" aria-labelledby="projects-title">
+        <div class="section-bar">
+          <span class="mono section-index">04 / EZSNAPPS</span>
+          <span class="mono section-meta">INDEPENDENT PRODUCT LAB · <span id="visible-count">09</span> / 09</span>
+        </div>
+
+        <div class="section-heading-band section-heading-band--split reveal">
+          <div>
+            <h2 id="projects-title" class="section-title">
+              The <span class="text-accent">ezsnapps</span> suite.
+            </h2>
+            <p class="section-subtitle">
+              Beyond enterprise engineering at toCode.ai, I independently build and operate 8 focused web applications under ezsnapps.in.
+            </p>
+          </div>
+          <div class="projects-controls">
+            <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Filter projects by category"></div>
+            <div class="view-toggle" role="group" aria-label="Project layout view">
+              <button type="button" class="view-btn mono is-active" data-view="grid" aria-pressed="true">GRID</button>
+              <button type="button" class="view-btn mono" data-view="list" aria-pressed="false">LIST</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid" role="region" aria-live="polite" aria-label="ezsnapps product list"></div>
+      </section>
+
+      <!-- 05 / TECHNICAL STACK -->
+      <section id="stack" class="band" data-section="stack" aria-labelledby="stack-title">
+        <div class="section-bar">
+          <span class="mono section-index">05 / STACK</span>
+          <span class="mono section-meta">8 CORE COMPETENCY DOMAINS</span>
+        </div>
+
+        <div class="section-heading-band reveal">
+          <h2 id="stack-title" class="section-title">
+            Technical <span class="text-accent">competencies</span>.
+          </h2>
+          <p class="section-subtitle">
+            Full-spectrum engineering breadth across backend systems, AI/ML vision, core banking integrations, security, cloud infrastructure, and frontend craft.
+          </p>
+        </div>
+
+        <div class="stack-grid" id="stack-grid"></div>
+      </section>
+
+      <!-- 06 / CAREER, EDUCATION, CERTIFICATIONS & GUIDES -->
+      <section id="experience" class="band" data-section="experience" aria-labelledby="experience-title">
+        <div class="section-bar">
+          <span class="mono section-index">06 / CAREER</span>
+          <span class="mono section-meta">EXPERIENCE · EDUCATION · CERTIFICATIONS</span>
+        </div>
+
+        <div class="section-heading-band reveal">
+          <h2 id="experience-title" class="section-title">
+            Career &amp; <span class="text-accent">credentials</span>.
+          </h2>
+          <p class="section-subtitle">
+            Progressive ownership from Full Stack Developer to Lead Technologist architecting regulated fintech systems and shipping independent software.
+          </p>
+        </div>
+
+        <div class="subband-head mono">
+          <span>PROFESSIONAL EXPERIENCE</span>
+          <span>2017 — PRESENT (10 YRS)</span>
+        </div>
+        <div class="timeline-list" id="timeline-list"></div>
+
+        <div class="edu-cert-split">
+          <div class="cred-col">
+            <div class="subband-head mono">
+              <span>EDUCATION</span>
+              <span>03 DEGREES</span>
+            </div>
+            <div id="education-list"></div>
+          </div>
+          <div class="cred-col">
+            <div class="subband-head mono">
+              <span>CERTIFICATIONS &amp; TRAINING</span>
+              <span>CONTINUOUS</span>
+            </div>
+            <div id="cert-list"></div>
+          </div>
+        </div>
+
+        <div class="guides-band">
+          <div class="subband-head mono">
+            <span>SELECTED GUIDES &amp; NOTES</span>
+            <span>EZSNAPPS.IN/BLOGS</span>
+          </div>
+          <ul class="guides-list" id="guides-list"></ul>
+        </div>
+      </section>
+
+      <!-- 07 / CONTACT -->
+      <section id="contact" class="band band-last" data-section="contact" aria-labelledby="contact-title">
+        <div class="section-bar">
+          <span class="mono section-index">07 / CONTACT</span>
+          <span class="mono section-meta">INTERVIEW &amp; LEADERSHIP INQUIRIES</span>
+        </div>
+
+        <div class="contact-single">
+          <div class="contact-info">
+            <h2 id="contact-title" class="section-title">
+              Let's build at <span class="text-accent">scale</span>.
+            </h2>
+            <p class="section-subtitle">
+              Open to Lead Technologist, Staff/Senior Full-Stack, and AI Engineering roles where architecture,
+              security, reliability, and product ownership matter.
+            </p>
+          </div>
+
+          <div class="contact-matrix contact-matrix--grid">
+            <div class="contact-row">
+              <span class="contact-key mono">PHONE / WHATSAPP</span>
+              <div class="contact-val">
+                <a href="tel:+918489520653">+91 8489520653</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <span class="contact-key mono">PRIMARY EMAIL</span>
+              <div class="contact-val">
+                <a href="mailto:nec0914014@gmail.com">nec0914014@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <span class="contact-key mono">LINKEDIN</span>
+              <div class="contact-val">
+                <a href="https://www.linkedin.com/in/ezhil-u/" target="_blank" rel="noopener noreferrer">linkedin.com/in/ezhil-u ↗</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <span class="contact-key mono">GITHUB</span>
+              <div class="contact-val">
+                <a href="https://github.com/ezhil-u" target="_blank" rel="noopener noreferrer">github.com/ezhil-u ↗</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <span class="contact-key mono">LEETCODE</span>
+              <div class="contact-val">
+                <a href="https://leetcode.com/u/ezhil-u/" target="_blank" rel="noopener noreferrer">leetcode.com/u/ezhil-u ↗</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <span class="contact-key mono">LOCATION</span>
+              <div class="contact-val">
+                <span>Chennai, Tamil Nadu, India (IST)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Architectural Multi-Column Footer -->
+      <footer class="footer">
+        <div class="footer-grid">
+          <div class="footer-brand-col">
+            <div class="footer-mark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect x="2" y="2" width="20" height="20" stroke="currentColor" stroke-width="2.2"/>
+                <path d="M7 7.5H17M7 12H14.5M7 16.5H17" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/>
+              </svg>
+            </div>
+            <p class="footer-blurb">
+              Ezhilarasan Udayakumar — Lead Technologist with 10 years architecting AI-powered fintech platforms and independent web products.
+            </p>
+            <a href="mailto:nec0914014@gmail.com" class="footer-email mono">NEC0914014@GMAIL.COM</a>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-col-title mono">PORTFOLIO</h3>
+            <ul class="footer-links">
+              <li><a href="#profile">Profile</a></li>
+              <li><a href="#enterprise">Enterprise work</a></li>
+              <li><a href="#highlights">Strengths</a></li>
+              <li><a href="#projects">ezsnapps lab</a></li>
+              <li><a href="#experience">Career &amp; edu</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-col-title mono">ENTERPRISE</h3>
+            <ul class="footer-links">
+              <li><button type="button" class="footer-link-btn" data-open-project="digid">Digid (Video KYC)</button></li>
+              <li><button type="button" class="footer-link-btn" data-open-project="botwit">Botwit.ai</button></li>
+              <li><button type="button" class="footer-link-btn" data-open-project="aiwise">aiWise</button></li>
+              <li><button type="button" class="footer-link-btn" data-open-project="accountable">Accountable</button></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-col-title mono">EZSNAPPS</h3>
+            <ul class="footer-links">
+              <li><a href="https://books.ezsnapps.in" target="_blank" rel="noopener noreferrer">Bookkeeping</a></li>
+              <li><a href="http://ocr.ezsnapps.in" target="_blank" rel="noopener noreferrer">OCR Engine</a></li>
+              <li><a href="https://pdf.ezsnapps.in" target="_blank" rel="noopener noreferrer">PDF Editor</a></li>
+              <li><a href="https://appointment.ezsnapps.in" target="_blank" rel="noopener noreferrer">Appointment</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-col-title mono">CONNECT</h3>
+            <ul class="footer-links">
+              <li><a href="https://github.com/ezhil-u" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+              <li><a href="https://www.linkedin.com/in/ezhil-u/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+              <li><a href="https://leetcode.com/u/ezhil-u/" target="_blank" rel="noopener noreferrer">LeetCode ↗</a></li>
+              <li><a href="https://ezsnapps.in" target="_blank" rel="noopener noreferrer">ezsnapps.in ↗</a></li>
+              <li><button type="button" class="footer-link-btn" id="print-cv-footer">Print / Save CV</button></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom mono">
+          <span>© 2026 EZHILARASAN UDAYAKUMAR</span>
+          <span>CHENNAI, INDIA</span>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Native Accessible Case Study Dialog -->
+  <dialog class="case-dialog" id="case-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-topbar">
+        <div class="dialog-topbar-left">
+          <span class="index-badge mono" id="dialog-badge">01</span>
+          <span class="mono dialog-category" id="dialog-category">CATEGORY</span>
+        </div>
+        <div class="dialog-topbar-right">
+          <button type="button" class="dialog-nav-btn mono" id="dialog-prev" aria-label="Previous project">← PREV</button>
+          <button type="button" class="dialog-nav-btn mono" id="dialog-next" aria-label="Next project">NEXT →</button>
+          <button type="button" class="dialog-close-btn mono" id="dialog-close" aria-label="Close case study">CLOSE [ESC]</button>
+        </div>
+      </div>
+
+      <div class="dialog-body" id="dialog-body"></div>
+    </div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

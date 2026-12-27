@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" fill="none">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="#101014" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#f2f1ee"/>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <path d="M24 40V24H40M760 24H776V40M776 460V476H760M40 476H24V460" stroke="#101014" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <rect x="44" y="38" width="10" height="10" fill="#e8204f"/>
+  <text x="64" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#101014">E01 // DIGID — DIGITAL ONBOARDING &amp; VIDEO KYC</text>
+  <text x="756" y="47" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#e8204f">600K+ USERS</text>
+  <line x1="44" y1="62" x2="756" y2="62" stroke="#101014" stroke-opacity="0.16"/>
+
+  <!-- Left: 4-Stage AI Verification Pipeline -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <rect x="52" y="96" width="248" height="68" fill="#faf9f7" stroke="#101014" stroke-width="1.3"/>
+    <rect x="52" y="96" width="6" height="68" fill="#e8204f"/>
+    <text x="72" y="124" font-size="10.5" font-weight="700" fill="#101014">01  FACE VERIFICATION</text>
+    <text x="72" y="145" font-size="9.5" fill="#101014" fill-opacity="0.58">MTCNN + INCEPTIONRESNETV1</text>
+
+    <rect x="52" y="178" width="248" height="68" fill="#faf9f7" stroke="#101014" stroke-width="1.3"/>
+    <rect x="52" y="178" width="6" height="68" fill="#0ea5e9"/>
+    <text x="72" y="206" font-size="10.5" font-weight="700" fill="#101014">02  DOCUMENT OCR</text>
+    <text x="72" y="227" font-size="9.5" fill="#101014" fill-opacity="0.58">MMOCR + DOCTR PIPELINE</text>
+
+    <rect x="52" y="260" width="248" height="68" fill="#faf9f7" stroke="#101014" stroke-width="1.3"/>
+    <rect x="52" y="260" width="6" height="68" fill="#00a873"/>
+    <text x="72" y="288" font-size="10.5" font-weight="700" fill="#101014">03  LIVENESS / ANTI-SPOOF</text>
+    <text x="72" y="309" font-size="9.5" fill="#101014" fill-opacity="0.58">DENSENET121 + SE-RESNEXT50</text>
+
+    <rect x="52" y="342" width="248" height="68" fill="#faf9f7" stroke="#101014" stroke-width="1.3"/>
+    <rect x="52" y="342" width="6" height="68" fill="#d97700"/>
+    <text x="72" y="370" font-size="10.5" font-weight="700" fill="#101014">04  SIGNATURE VERIFY</text>
+    <text x="72" y="391" font-size="9.5" fill="#101014" fill-opacity="0.58">YOLOV5 + CYCLEGAN</text>
+  </g>
+
+  <!-- Connector Arrows -->
+  <g stroke="#101014" stroke-opacity="0.45" stroke-width="1.3">
+    <path d="M300 130H334V250H358"/>
+    <path d="M300 212H358"/>
+    <path d="M300 294H358"/>
+    <path d="M300 376H334V256H358"/>
+  </g>
+
+  <!-- Center: Security & Celery Queue -->
+  <rect x="358" y="138" width="166" height="228" fill="#101014"/>
+  <rect x="358" y="138" width="166" height="6" fill="#e8204f"/>
+  <text x="441" y="176" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.4" fill="#e8204f">ORCHESTRATION</text>
+  <text x="441" y="204" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="800" fill="#f2f1ee">FASTAPI</text>
+  <text x="441" y="226" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#f2f1ee" fill-opacity="0.7">+ CELERY QUEUE</text>
+  <line x1="382" y1="246" x2="500" y2="246" stroke="#f2f1ee" stroke-opacity="0.2"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#f2f1ee" text-anchor="middle">
+    <text x="441" y="274">LDAP + 2FA AUTH</text>
+    <text x="441" y="296">E2E ENCRYPTION</text>
+    <text x="441" y="318">SOAP / ZEEP</text>
+    <text x="441" y="340" fill="#00a873">99.9% AWS UPTIME</text>
+  </g>
+
+  <!-- Right Connector -->
+  <path d="M524 252H556" stroke="#101014" stroke-width="1.5"/>
+
+  <!-- Right: Finacle Banking APIs & Impact -->
+  <rect x="556" y="96" width="192" height="148" fill="#faf9f7" stroke="#101014" stroke-width="1.4"/>
+  <rect x="556" y="96" width="192" height="32" fill="#e8204f"/>
+  <text x="652" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#fff">FINACLE CORE APIS</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#101014">
+    <text x="574" y="156">CRM → CIF CREATION</text>
+    <text x="574" y="182">CORE → SAVINGS ACCT</text>
+    <text x="574" y="208">SVS → SIGN &amp; PHOTO</text>
+    <text x="574" y="232" font-size="9" fill="#101014" fill-opacity="0.5">TRACE ID LOGGING</text>
+  </g>
+
+  <rect x="556" y="262" width="192" height="68" fill="#101014"/>
+  <text x="574" y="286" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1" fill="#f2f1ee" fill-opacity="0.6">FRAUD REDUCTION</text>
+  <text x="574" y="317" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" fill="#e8204f">~30%</text>
+
+  <rect x="556" y="342" width="192" height="68" fill="#faf9f7" stroke="#101014" stroke-width="1.4"/>
+  <text x="574" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1" fill="#101014" fill-opacity="0.55">DEBUG TIME SAVED</text>
+  <text x="574" y="397" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800" fill="#101014">48h/app</text>
+
+  <line x1="44" y1="438" x2="756" y2="438" stroke="#101014" stroke-opacity="0.16"/>
+  <text x="44" y="460" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#101014" fill-opacity="0.5">TOCODE.AI · LEAD TECHNOLOGIST · 2020 — PRESENT</text>
+  <text x="756" y="460" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#e8204f">AWS · NGINX · DOCKER</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" fill="none">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="#101014" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#f2f1ee"/>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <path d="M24 40V24H40M760 24H776V40M776 460V476H760M40 476H24V460" stroke="#101014" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <rect x="44" y="38" width="10" height="10" fill="#3568c9"/>
+  <text x="64" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#101014">FIG 04 // APPOINTMENT &amp; CALENDAR SYNC</text>
+  <text x="756" y="47" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#3568c9">2-WAY SYNC</text>
+  <line x1="44" y1="62" x2="756" y2="62" stroke="#101014" stroke-opacity="0.16"/>
+
+  <!-- Calendar Grid Panel -->
+  <rect x="52" y="96" width="450" height="316" fill="#faf9f7" stroke="#101014" stroke-width="1.4"/>
+  <rect x="52" y="96" width="450" height="42" fill="#101014"/>
+  <text x="72" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#f2f1ee">BOOKING MATRIX // 24/7 SLOTS</text>
+  <text x="482" y="122" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#7aa8ff">GCAL LIVE</text>
+
+  <!-- 5x4 architectural cells -->
+  <g stroke="#101014" stroke-opacity="0.18">
+    <line x1="52" y1="192" x2="502" y2="192"/>
+    <line x1="52" y1="247" x2="502" y2="247"/>
+    <line x1="52" y1="302" x2="502" y2="302"/>
+    <line x1="52" y1="357" x2="502" y2="357"/>
+    <line x1="142" y1="138" x2="142" y2="412"/>
+    <line x1="232" y1="138" x2="232" y2="412"/>
+    <line x1="322" y1="138" x2="322" y2="412"/>
+    <line x1="412" y1="138" x2="412" y2="412"/>
+  </g>
+  <!-- Day numbers -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#101014" fill-opacity="0.45">
+    <text x="64" y="160">01</text><text x="154" y="160">02</text><text x="244" y="160">03</text><text x="334" y="160">04</text><text x="424" y="160">05</text>
+    <text x="64" y="215">06</text><text x="154" y="215">07</text><text x="244" y="215">08</text><text x="334" y="215">09</text><text x="424" y="215">10</text>
+    <text x="64" y="270">11</text><text x="154" y="270">12</text><text x="244" y="270">13</text><text x="334" y="270">14</text><text x="424" y="270">15</text>
+    <text x="64" y="325">16</text><text x="154" y="325">17</text><text x="244" y="325">18</text><text x="334" y="325">19</text><text x="424" y="325">20</text>
+    <text x="64" y="380">21</text><text x="154" y="380">22</text><text x="244" y="380">23</text><text x="334" y="380">24</text><text x="424" y="380">25</text>
+  </g>
+  <!-- Highlighted booked slots -->
+  <rect x="232" y="192" width="90" height="55" fill="#3568c9"/>
+  <text x="244" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#fff">08</text>
+  <text x="244" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#fff">10:30</text>
+
+  <rect x="142" y="247" width="90" height="55" fill="#101014"/>
+  <text x="154" y="269" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#f2f1ee">12</text>
+  <text x="154" y="289" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#7aa8ff">BOOKED</text>
+
+  <rect x="322" y="302" width="90" height="55" fill="#3568c9"/>
+  <text x="334" y="324" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#fff">19</text>
+  <text x="334" y="344" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#fff">15:00</text>
+
+  <!-- Right Panel: Reminder Stack & Clock -->
+  <rect x="530" y="96" width="218" height="198" fill="#faf9f7" stroke="#101014" stroke-width="1.4"/>
+  <circle cx="639" cy="176" r="46" stroke="#101014" stroke-width="2" fill="#f2f1ee"/>
+  <path d="M639 144V176L662 190" stroke="#3568c9" stroke-width="3" stroke-linecap="square"/>
+  <rect x="635" y="172" width="8" height="8" fill="#101014"/>
+  <text x="639" y="256" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1" fill="#101014">AUTO REMINDERS</text>
+  <text x="639" y="274" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#101014" fill-opacity="0.55">24H &amp; 2H SMS / EMAIL</text>
+
+  <rect x="530" y="314" width="218" height="98" fill="#3568c9"/>
+  <text x="550" y="346" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#fff" fill-opacity="0.82">NO-SHOWS REDUCED</text>
+  <text x="550" y="390" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="800" fill="#fff">90%</text>
+
+  <line x1="44" y1="438" x2="756" y2="438" stroke="#101014" stroke-opacity="0.16"/>
+  <text x="44" y="460" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#101014" fill-opacity="0.5">SAVE 4+ HOURS/WEEK · MULTI-STAFF CALENDARS</text>
+  <text x="756" y="460" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#3568c9">APPOINTMENT.EZSNAPPS.IN</text>
+</svg>

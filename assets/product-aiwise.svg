@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" fill="none">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="#101014" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#f2f1ee"/>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <path d="M24 40V24H40M760 24H776V40M776 460V476H760M40 476H24V460" stroke="#101014" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <rect x="44" y="38" width="10" height="10" fill="#00a873"/>
+  <text x="64" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#101014">E03 // AIWISE — AI PERSONAL FINANCE</text>
+  <text x="756" y="47" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#00a873">2019 — 2020</text>
+  <line x1="44" y1="62" x2="756" y2="62" stroke="#101014" stroke-opacity="0.16"/>
+
+  <!-- Mobile App Frame -->
+  <rect x="76" y="96" width="212" height="316" fill="#101014"/>
+  <rect x="86" y="114" width="192" height="280" fill="#faf9f7"/>
+  <rect x="86" y="114" width="192" height="36" fill="#00a873"/>
+  <text x="182" y="136" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#fff">IWISH GOALS</text>
+  <!-- Goal bars -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">
+    <text x="102" y="176" fill="#101014" font-weight="700">SAVINGS TARGET</text>
+    <rect x="102" y="186" width="160" height="10" fill="#e9e8e4"/>
+    <rect x="102" y="186" width="128" height="10" fill="#00a873"/>
+    <text x="102" y="228" fill="#101014" font-weight="700">GADGET FUND</text>
+    <rect x="102" y="238" width="160" height="10" fill="#e9e8e4"/>
+    <rect x="102" y="238" width="96" height="10" fill="#101014"/>
+    <text x="102" y="280" fill="#101014" font-weight="700">TRAVEL GOAL</text>
+    <rect x="102" y="290" width="160" height="10" fill="#e9e8e4"/>
+    <rect x="102" y="290" width="68" height="10" fill="#00a873"/>
+  </g>
+  <rect x="102" y="330" width="160" height="42" fill="#101014"/>
+  <text x="182" y="355" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#f2f1ee">ONE-CLICK OVERVIEW</text>
+
+  <!-- Right Top: Bank Statement Summarizer -->
+  <rect x="328" y="96" width="420" height="168" fill="#faf9f7" stroke="#101014" stroke-width="1.4"/>
+  <text x="350" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#101014">PDF READER &amp; STATEMENT SUMMARIZER</text>
+  <rect x="350" y="146" width="150" height="96" fill="#e9e8e4" stroke="#101014"/>
+  <rect x="366" y="164" width="110" height="7" fill="#101014"/>
+  <rect x="366" y="180" width="118" height="6" fill="#101014" fill-opacity="0.35"/>
+  <rect x="366" y="196" width="96" height="6" fill="#101014" fill-opacity="0.35"/>
+  <rect x="366" y="212" width="112" height="6" fill="#00a873"/>
+  <path d="M506 194H544" stroke="#00a873" stroke-width="2.2"/>
+  <path d="M535 186L547 194L535 202" stroke="#00a873" stroke-width="2.2" fill="none"/>
+  <!-- Categorized stacked blocks -->
+  <rect x="558" y="146" width="168" height="26" fill="#00a873"/>
+  <text x="572" y="163" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#fff">ESSENTIALS</text>
+  <rect x="558" y="181" width="136" height="26" fill="#101014"/>
+  <text x="572" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#f2f1ee">TRAVEL &amp; BILLS</text>
+  <rect x="558" y="216" width="102" height="26" fill="#e9e8e4" stroke="#101014"/>
+  <text x="572" y="233" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#101014">SAVINGS</text>
+
+  <!-- Right Bottom: Stack Card -->
+  <rect x="328" y="284" width="420" height="128" fill="#101014"/>
+  <rect x="328" y="284" width="8" height="128" fill="#00a873"/>
+  <text x="358" y="318" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.2" fill="#00a873">WEB &amp; MOBILE PLATFORM</text>
+  <text x="358" y="352" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" fill="#f2f1ee">Ionic · Angular · Django</text>
+  <text x="358" y="382" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#f2f1ee" fill-opacity="0.7">Python · MySQL · Categorization AI · UI Lead</text>
+
+  <line x1="44" y1="438" x2="756" y2="438" stroke="#101014" stroke-opacity="0.16"/>
+  <text x="44" y="460" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#101014" fill-opacity="0.5">END-TO-END UI LEADERSHIP &amp; BACKEND APIS</text>
+  <text x="756" y="460" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1" fill="#00a873">TOCODE.AI</text>
+</svg>
