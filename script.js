@@ -574,11 +574,6 @@
         });
       });
     }
-
-    ['print-cv-top', 'print-cv-hero', 'print-cv-footer'].forEach((id) => {
-      const btn = document.getElementById(id);
-      if (btn) btn.addEventListener('click', () => window.print());
-    });
   }
 
   /* ----------------------------------------------------------------------
