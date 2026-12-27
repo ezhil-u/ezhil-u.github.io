@@ -15,7 +15,7 @@ window.PORTFOLIO_DATA = {
     experienceYears: '10 Years (Jan 2017 – Present)',
     location: 'Chennai, Tamil Nadu, India',
     timezone: 'Asia/Kolkata',
-    availability: 'Open to Lead / Staff / Principal Engineering Roles',
+    availability: 'Chennai, Tamil Nadu, India · Lead Technologist / Senior Software Engineering Roles',
     phone: '+91 8489520653',
     email: 'nec0914014@gmail.com',
     brandEmail: 'contact@ezsnapps.in',
