@@ -25,15 +25,3 @@ Chennai, Tamil Nadu, India · Open to Lead / Staff / Senior Engineering Roles
 - **Cloud, Data & Security:** AWS (EC2, Load Balancer), NGINX, GCP, Docker, CI/CD, PostgreSQL, MySQL, Oracle, MongoDB, Redis, Celery, LDAP, 2FA, JWT, RBAC
 
 ---
-
-## Portfolio Website (Raw HTML, CSS & JS)
-
-This repository also hosts my **Swiss-Grid Neo-Brutalist** portfolio built with zero frameworks or build tools.
-
-```bash
-python3 -m http.server 8080
-```
-
-Open `http://localhost:8080` (or open `index.html` directly). Edit `data.js` to update any project, metric, or credential.
-
-> **Tip for GitHub Pages:** Enable **Settings → Pages → Deploy from branch (`main`, `/ (root)`)** to publish this portfolio live at `https://ezhil-u.github.io/ezhil-u/`.
