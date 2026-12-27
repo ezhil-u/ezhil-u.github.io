@@ -2604,6 +2604,14 @@ code {
    Print / Classic Resume PDF Stylesheet
    ========================================================================== */
 @media print {
+  @page {
+    margin: 0;
+  }
+
+  body {
+    padding: 12mm;
+  }
+
   :root {
     --bg: #ffffff;
     --bg-raised: #ffffff;
