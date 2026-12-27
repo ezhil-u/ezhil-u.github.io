@@ -663,14 +663,6 @@ code {
   transform: scale(1.03);
 }
 
-[data-theme="light"] .portrait-img--dark {
-  display: none;
-}
-
-[data-theme="dark"] .portrait-img--light {
-  display: none;
-}
-
 .portrait-caption {
   width: 100%;
   display: flex;
