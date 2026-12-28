@@ -102,7 +102,7 @@
           <div class="enterprise-row-body">
             <div class="enterprise-row-meta">
               <span class="index-badge index-badge--sm mono" style="--badge-color: ${escapeHtml(p.accent)}">${escapeHtml(p.index)}</span>
-              <span class="enterprise-row-org mono">TOCODE TECHNOLOGIES · ${escapeHtml(p.status)}</span>
+              <span class="enterprise-row-org mono">TOCODE.AI · ${escapeHtml(p.status)}</span>
             </div>
 
             <h3 class="enterprise-row-title">
@@ -422,7 +422,7 @@
               </div>
               <div>
                 <span class="dialog-fact-label mono">${isEnterprise ? 'ORGANIZATION' : 'LIVE URL'}</span>
-                <span class="dialog-fact-val mono">${escapeHtml(isEnterprise ? 'TOCODE TECHNOLOGIES PRIVATE LIMITED' : p.url.replace(/^https?:\/\//, ''))}</span>
+                <span class="dialog-fact-val mono">${escapeHtml(isEnterprise ? 'toCode.ai' : p.url.replace(/^https?:\/\//, ''))}</span>
               </div>
             </div>
           </div>

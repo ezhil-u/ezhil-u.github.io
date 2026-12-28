@@ -10,7 +10,7 @@ window.PORTFOLIO_DATA = {
     shortName: 'Ezhilarasan U',
     monogram: 'EU',
     role: 'Lead Technologist · Fintech, Backend & Full-Stack Engineer',
-    company: 'TOCODE TECHNOLOGIES PRIVATE LIMITED',
+    company: 'toCode.ai',
     brand: 'ezsnapps',
     experienceYears: '10 Years (Jan 2017 – Present)',
     location: 'Chennai, Tamil Nadu, India',
@@ -29,7 +29,7 @@ window.PORTFOLIO_DATA = {
   },
 
   metrics: [
-    { value: '10', label: 'YEARS IN FINTECH', note: 'Jan 2017 – Present · TOCODE TECHNOLOGIES' },
+    { value: '10', label: 'YEARS IN FINTECH', note: 'Jan 2017 – Present · toCode.ai' },
     { value: '600K+', label: 'CUSTOMERS ONBOARDED', note: 'Digid Digital Onboarding & Video KYC' },
     { value: '99.9%', label: 'PRODUCTION UPTIME', note: 'AWS EC2 · NGINX · Load Balancers' },
     { value: '~30%', label: 'FRAUD REDUCTION', note: 'Integrated verification & liveness flows' }
@@ -49,7 +49,7 @@ window.PORTFOLIO_DATA = {
       summary:
         'Enterprise Video KYC & AI identity verification platform scaled to 600,000+ banking customers with 99.9% uptime on AWS and core Finacle integration.',
       metric: '600K+ USERS · 99.9% UPTIME',
-      role: 'Lead Technologist & Systems Architect (TOCODE TECHNOLOGIES PRIVATE LIMITED)',
+      role: 'Lead Technologist & Systems Architect (toCode.ai)',
       stack: [
         'Python',
         'FastAPI',
@@ -100,7 +100,7 @@ window.PORTFOLIO_DATA = {
       summary:
         'AI-driven omni-channel chatbot engine (Nudge Bot) automating loan applications and payments across Email, SMS, and WhatsApp with no-code flow scripting.',
       metric: '4 VERTICALS · OMNI-CHANNEL',
-      role: 'Lead Technologist (TOCODE TECHNOLOGIES PRIVATE LIMITED)',
+      role: 'Lead Technologist (toCode.ai)',
       stack: ['FastAPI', 'SQLModel', 'PostgreSQL', 'SQLite', 'Vue.js', 'TypeScript', 'Tailwind CSS', 'REST APIs'],
       description:
         'Designed and managed AI-driven conversational automation and omni-channel customer engagement workflows empowering non-technical business teams to author and ship flows rapidly.',
@@ -134,7 +134,7 @@ window.PORTFOLIO_DATA = {
       summary:
         'Full-stack web and mobile finance app featuring AI expense categorization, PDF bank statement summarizer, and personalized iWish savings goal tracking.',
       metric: 'WEB + MOBILE · UI LEAD',
-      role: 'Full-Stack & UI Lead (TOCODE TECHNOLOGIES PRIVATE LIMITED)',
+      role: 'Full-Stack & UI Lead (toCode.ai)',
       stack: ['Ionic', 'Angular', 'Django', 'Python', 'MySQL', 'PDF Parsing', 'Categorization AI'],
       description:
         'Delivered both mobile (Ionic/Angular) and backend (Django/Python/MySQL) engineering alongside leading overall UI architecture for a customer-facing personal finance assistant.',
@@ -168,7 +168,7 @@ window.PORTFOLIO_DATA = {
       summary:
         'End-to-end SME accounting suite covering inventory, quotes, invoicing, expenses, payroll, granular RBAC, and one-click GST / e-Waybill compliance.',
       metric: '90+ HRS GST SAVED',
-      role: 'Senior Developer (TOCODE TECHNOLOGIES PRIVATE LIMITED)',
+      role: 'Senior Developer (toCode.ai)',
       stack: ['PHP', 'CodeIgniter', 'MySQL', 'JavaScript', 'jQuery', 'HTML5', 'CSS3', 'GST & e-Waybill APIs'],
       description:
         'Built core financial management modules automating daily accounting, billing, inventory, payroll, and statutory tax compliance for small and medium enterprises.',
@@ -226,7 +226,7 @@ window.PORTFOLIO_DATA = {
       index: '06',
       title: 'Full-lifecycle leadership & product craft',
       description:
-        'Leading cross-functional teams from architecture through production deployment at TOCODE TECHNOLOGIES PRIVATE LIMITED, while independently designing, shipping, and maintaining 8 live web applications under ezsnapps.in.'
+        'Leading cross-functional teams from architecture through production deployment at toCode.ai, while independently designing, shipping, and maintaining 8 live web applications under ezsnapps.in.'
     }
   ],
 
@@ -596,14 +596,14 @@ window.PORTFOLIO_DATA = {
     {
       period: 'OCT 2020 — PRESENT',
       title: 'Lead Technologist',
-      org: 'TOCODE TECHNOLOGIES PRIVATE LIMITED · Chennai, India',
+      org: 'toCode.ai · Chennai, India',
       detail:
         'Architected and led Digid (Video KYC & Digital Onboarding) scaling to 600,000+ banking customers with ~30% estimated fraud reduction and 99.9% AWS uptime. Integrated open-source verification & OCR libraries (DocTR, Surya OCR, MMOCR, MTCNN, MediaPipe), Finacle API microservices, LDAP/2FA/E2E encryption, Celery sequential queues, and Botwit.ai (2024) omni-channel automation.'
     },
     {
       period: 'JAN 2017 — OCT 2020',
       title: 'Full Stack / Senior Developer',
-      org: 'TOCODE TECHNOLOGIES PRIVATE LIMITED · Chennai, India',
+      org: 'toCode.ai · Chennai, India',
       detail:
         'Built aiWise (2019–2020) web & mobile finance assistant (Ionic, Angular, Django, AI categorization, PDF statement summarizer, iWish) and Accountable (2017–2019) SME ERP suite (PHP, CodeIgniter, MySQL, GST & e-Waybill APIs saving 90+ hrs of manual compliance, granular RBAC).'
     },
@@ -683,7 +683,7 @@ window.PORTFOLIO_DATA = {
   "name": "Ezhilarasan Udayakumar",
   "handle": "@ezhil-u",
   "role": "Lead Technologist | Full-Stack & AI Systems Architect",
-  "experience": "10 years (Jan 2017 - Present @ TOCODE TECHNOLOGIES PRIVATE LIMITED)",
+  "experience": "10 years (Jan 2017 - Present @ toCode.ai)",
   "scale": "600,000+ banking customers onboarded | 99.9% AWS uptime",
   "core_backend": ["Python", "FastAPI", "Django", "Flask", "Go", "Rust", "PHP"],
   "frontend": ["Vue.js", "Angular", "Ionic", "TypeScript", "HTML5", "CSS3"],
