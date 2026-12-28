@@ -1039,24 +1039,145 @@ code {
 }
 
 /* ==========================================================================
-   02 / ENTERPRISE WORK — 2x2 Architectural Case Study Grid
+   02 / ENTERPRISE WORK — Full-Width Horizontal Case Study Rows
+   Clearly distinct from the compact 3x3 ezsnapps product catalog below.
    ========================================================================== */
 .enterprise-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1px;
-  background: var(--line);
-}
-
-.enterprise-card {
-  position: relative;
-  background: var(--bg-raised);
   display: flex;
   flex-direction: column;
+  background: var(--bg-raised);
+}
+
+.enterprise-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 44%) minmax(0, 56%);
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-raised);
   transition: background 0.2s ease;
 }
 
-.enterprise-card::before,
+.enterprise-row:last-child {
+  border-bottom: 0;
+}
+
+.enterprise-row::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--card-accent, var(--accent));
+  transform: scaleY(0);
+  transform-origin: top center;
+  transition: transform 0.28s cubic-bezier(0.22, 0.61, 0.36, 1);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.enterprise-row:hover {
+  background: var(--bg);
+}
+
+.enterprise-row:hover::before {
+  transform: scaleY(1);
+}
+
+.enterprise-row-media {
+  width: 100%;
+  background: #f2f1ee;
+  border-right: 1px solid var(--line);
+  padding: 20px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.enterprise-row-media img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  transition: transform 0.35s ease;
+}
+
+.enterprise-row:hover .enterprise-row-media img {
+  transform: scale(1.03);
+}
+
+.enterprise-row-body {
+  padding: 34px 38px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 13px;
+}
+
+.enterprise-row-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.enterprise-row-org {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--faint);
+}
+
+.enterprise-row-title {
+  margin: 0;
+}
+
+.enterprise-title-btn {
+  text-align: left;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-stretch: 110%;
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+  line-height: 1.16;
+  letter-spacing: -0.02em;
+  color: var(--ink-strong);
+  transition: color 0.15s ease;
+}
+
+.enterprise-title-btn:hover {
+  color: var(--card-accent, var(--accent-ink));
+}
+
+.enterprise-row-summary {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.62;
+  color: var(--muted);
+  max-width: 56ch;
+}
+
+.enterprise-row-impact {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  color: var(--accent-ink);
+}
+
+.enterprise-row-actions {
+  margin-top: 6px;
+}
+
+.enterprise-cta {
+  min-height: 40px;
+  padding: 0 18px;
+}
+
+.enterprise-cta:hover {
+  background: var(--card-accent, var(--accent));
+  border-color: var(--card-accent, var(--accent));
+  color: #ffffff;
+}
+
 .project-card::before {
   content: '';
   position: absolute;
@@ -1072,29 +1193,46 @@ code {
   pointer-events: none;
 }
 
-.enterprise-card:hover::before,
 .project-card:hover::before {
   transform: scaleX(1);
-}
-
-.enterprise-card:hover {
-  background: var(--bg);
 }
 
 .enterprise-chips {
   display: flex;
   flex-wrap: wrap;
-  gap: 5px;
-  margin-top: 6px;
+  gap: 6px;
+  margin-top: 2px;
 }
 
 .enterprise-chip {
   font-size: 11px;
-  letter-spacing: 0.05em;
-  padding: 3px 7px;
+  letter-spacing: 0.04em;
+  padding: 4px 8px;
   border: 1px solid var(--line);
   background: var(--bg);
   color: var(--muted);
+}
+
+.project-title-btn {
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  transition: color 0.15s ease;
+}
+
+.project-title-btn:hover {
+  color: var(--card-accent, var(--accent-ink));
+}
+
+.card-ext-link--strong {
+  background: var(--bg-sunken);
+  color: var(--ink-strong);
+  font-weight: 600;
+}
+
+.card-ext-link--strong:hover {
+  background: var(--card-accent, var(--accent));
+  color: #ffffff;
 }
 
 /* Education & Certifications Split */
@@ -2392,7 +2530,7 @@ code {
 .theme-transition .band,
 .theme-transition .frame-main,
 .theme-transition .kpi-cell,
-.theme-transition .enterprise-card,
+.theme-transition .enterprise-row,
 .theme-transition .highlight-cell,
 .theme-transition .project-card,
 .theme-transition .project-list-row,
@@ -2469,7 +2607,7 @@ code {
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; filter: none; transition: none; }
   .section-bar::after { transform: scaleX(1); transition: none; }
-  .enterprise-card::before,
+  .enterprise-row::before,
   .project-card::before { transition: none; }
   .case-dialog[open] { animation: none; }
   .project-media-btn img,
@@ -2511,12 +2649,21 @@ code {
   }
 
   .showcase-grid,
-  .enterprise-grid,
+  .enterprise-row,
   .edu-cert-split,
   .spec-block-wrap,
   .dialog-hero,
   .dialog-content-grid {
     grid-template-columns: 1fr;
+  }
+
+  .enterprise-row-media {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .enterprise-row-body {
+    padding: 26px 22px;
   }
 
   .contact-matrix--grid {

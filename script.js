@@ -89,37 +89,41 @@
     grid.innerHTML = data.enterpriseProjects
       .map(
         (p) => `
-        <article class="enterprise-card reveal" style="--card-accent: ${escapeHtml(p.accent)}" data-project-id="${escapeHtml(p.id)}">
-          <div class="project-card-top">
-            <div class="project-card-id">
-              <span class="index-badge index-badge--sm mono" style="--badge-color: ${escapeHtml(p.accent)}">${escapeHtml(p.index)}</span>
-              <span class="project-cat mono">${escapeHtml(p.categoryLabel)}</span>
-            </div>
-            <span class="project-status mono">${escapeHtml(p.status)}</span>
-          </div>
-
+        <article class="enterprise-row reveal" style="--card-accent: ${escapeHtml(p.accent)}" data-project-id="${escapeHtml(p.id)}">
           <button
             type="button"
-            class="project-media-btn"
+            class="enterprise-row-media"
             data-open-project="${escapeHtml(p.id)}"
-            aria-label="Inspect ${escapeHtml(p.name)} architecture case study"
+            aria-label="Inspect ${escapeHtml(p.name)} case study"
           >
             <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.name)} architecture schematic" loading="lazy">
           </button>
 
-          <div class="project-body">
-            <h3 class="project-title">${escapeHtml(p.name)}</h3>
-            <p class="project-summary">${escapeHtml(p.summary)}</p>
-            <div class="enterprise-chips">
-              ${p.stack.slice(0, 6).map((s) => `<span class="enterprise-chip mono">${escapeHtml(s)}</span>`).join('')}
+          <div class="enterprise-row-body">
+            <div class="enterprise-row-meta">
+              <span class="index-badge index-badge--sm mono" style="--badge-color: ${escapeHtml(p.accent)}">${escapeHtml(p.index)}</span>
+              <span class="enterprise-row-org mono">TOCODE.AI · ${escapeHtml(p.status)}</span>
             </div>
-            <div class="project-metric mono">${escapeHtml(p.metric)}</div>
-          </div>
 
-          <div class="project-card-foot">
-            <button type="button" class="card-action-btn mono" data-open-project="${escapeHtml(p.id)}">
-              FULL ARCHITECTURE CASE STUDY →
-            </button>
+            <h3 class="enterprise-row-title">
+              <button type="button" class="enterprise-title-btn" data-open-project="${escapeHtml(p.id)}">
+                ${escapeHtml(p.name)}
+              </button>
+            </h3>
+
+            <p class="enterprise-row-summary">${escapeHtml(p.summary)}</p>
+
+            <div class="enterprise-row-impact mono">${escapeHtml(p.metric)}</div>
+
+            <div class="enterprise-chips">
+              ${p.stack.slice(0, 4).map((s) => `<span class="enterprise-chip mono">${escapeHtml(s)}</span>`).join('')}
+            </div>
+
+            <div class="enterprise-row-actions">
+              <button type="button" class="btn btn-primary mono enterprise-cta" data-open-project="${escapeHtml(p.id)}">
+                VIEW CASE STUDY <span aria-hidden="true">→</span>
+              </button>
+            </div>
           </div>
         </article>`
       )
@@ -262,10 +266,7 @@
         return `
         <article class="project-card" style="--card-accent: ${escapeHtml(project.accent)}" data-project-id="${escapeHtml(project.id)}">
           <div class="project-card-top">
-            <div class="project-card-id">
-              <span class="index-badge index-badge--sm mono" style="--badge-color: ${escapeHtml(project.accent)}">${escapeHtml(project.index)}</span>
-              <span class="project-cat mono">${escapeHtml(project.categoryLabel)}</span>
-            </div>
+            <span class="index-badge index-badge--sm mono" style="--badge-color: ${escapeHtml(project.accent)}">${escapeHtml(project.index)}</span>
             <span class="project-status mono${isSoon ? ' project-status--soon' : ''}">${escapeHtml(project.status)}</span>
           </div>
 
@@ -273,30 +274,31 @@
             type="button"
             class="project-media-btn"
             data-open-project="${escapeHtml(project.id)}"
-            aria-label="Inspect ${escapeHtml(project.name)} case study"
+            aria-label="Inspect ${escapeHtml(project.name)} details"
           >
             <img src="${escapeHtml(project.image)}" alt="${escapeHtml(project.name)} preview" loading="lazy">
           </button>
 
           <div class="project-body">
-            <div class="project-title-row">
-              <h3 class="project-title">${escapeHtml(project.name)}</h3>
-            </div>
+            <h3 class="project-title">
+              <button type="button" class="project-title-btn" data-open-project="${escapeHtml(project.id)}">
+                ${escapeHtml(project.name)}
+              </button>
+            </h3>
             <p class="project-summary">${escapeHtml(project.summary)}</p>
-            <div class="project-metric mono">${escapeHtml(project.metric)}</div>
           </div>
 
           <div class="project-card-foot">
             <button type="button" class="card-action-btn mono" data-open-project="${escapeHtml(project.id)}">
-              CASE STUDY →
+              DETAILS
             </button>
             <a
               href="${escapeHtml(project.url)}"
               target="_blank"
               rel="noopener noreferrer"
-              class="card-ext-link mono"
-              aria-label="Open ${escapeHtml(project.name)} live site"
-            >OPEN ↗</a>
+              class="card-ext-link card-ext-link--strong mono"
+              aria-label="Open ${escapeHtml(project.name)} live app"
+            >OPEN APP ↗</a>
           </div>
         </article>`;
       })
