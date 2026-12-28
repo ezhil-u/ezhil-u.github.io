@@ -71,10 +71,10 @@ window.PORTFOLIO_DATA = {
       solution:
         'Replaced Pytesseract with MMOCR + DocTR, introduced Celery sequential queues for stable AI inference, integrated Finacle CRM/CORE/SVS APIs via FastAPI + SOAP microservices, added LDAP/2FA/E2EE, refactored duplicated Django ORM into reusable OOP layers, and shipped correlation-ID logging saving 48 hours per application in debugging.',
       features: [
-        'Face detection & verification service integration using MTCNN + InceptionResNetV1',
-        'Document OCR upgraded from Pytesseract to MMOCR & DocTR open-source libraries',
-        'Anti-spoofing & liveness flow integration with DenseNet121 + SE-ResNeXt50',
-        'Assisted in integrating YOLOv5 + CycleGAN signature verification modules into production',
+        'Face matching service integration using MTCNN & liveness/fraud detection flows',
+        'Document OCR upgraded using open-source libraries (DocTR, Surya OCR, MMOCR)',
+        'Hand-gesture OTP verification implemented using MediaPipe',
+        'Assisted in integrating signature verification modules into production APIs',
         'Finacle API client plugins: CRM (CIF), CORE (savings), SVS (signature/photo) via FastAPI + SOAP UI',
         'Enterprise security: LDAP, Two-Factor Authentication (2FA), and end-to-end payload/URL encryption',
         'Celery sequential task processing eliminating AI model runtime memory overload',
@@ -196,7 +196,7 @@ window.PORTFOLIO_DATA = {
       index: '01',
       title: 'Applied OCR & ML library integration',
       description:
-        'Hands-on taking open-source packages and pre-built ML modules (OpenCV, MMOCR, DocTR, MTCNN, YOLOv5, CycleGAN, Camelot/PDF parsers) and integrating, stabilizing, and shipping them inside production FastAPI/Django APIs.'
+        'Hands-on integrating open-source packages into production FastAPI/Django APIs — fraud & liveness detection, face matching (MTCNN), hand-gesture OTP (MediaPipe), OCR (DocTR, Surya OCR, MMOCR), and PDF parsing (Camelot).'
     },
     {
       index: '02',
@@ -563,7 +563,7 @@ window.PORTFOLIO_DATA = {
     {
       index: '03',
       title: 'Applied OCR & ML Integration',
-      items: ['OpenCV · MMOCR · DocTR', 'MTCNN & YOLOv5 (Integration)', 'CycleGAN & SentenceTransformers', 'Camelot & PDF Parsing', 'PyTorch / TensorFlow (Usage)', 'Random Forest (Baseline Pipelines)']
+      items: ['DocTR · Surya OCR · MMOCR', 'MTCNN (Face Match)', 'MediaPipe (Hand-Gesture OTP)', 'OpenCV & Camelot PDF', 'Fraud & Liveness Checks', 'Random Forest (Baseline)']
     },
     {
       index: '04',
@@ -598,7 +598,7 @@ window.PORTFOLIO_DATA = {
       title: 'Lead Technologist',
       org: 'toCode.ai · Chennai, India',
       detail:
-        'Architected and led Digid (Video KYC & Digital Onboarding) scaling to 600,000+ banking customers with ~30% estimated fraud reduction and 99.9% AWS uptime. Integrated open-source OCR & verification libraries (MTCNN, MMOCR, DocTR, DenseNet121, YOLOv5, CycleGAN), Finacle API microservices, LDAP/2FA/E2E encryption, Celery sequential queues, and Botwit.ai (2024) omni-channel automation.'
+        'Architected and led Digid (Video KYC & Digital Onboarding) scaling to 600,000+ banking customers with ~30% estimated fraud reduction and 99.9% AWS uptime. Integrated open-source verification & OCR libraries (DocTR, Surya OCR, MMOCR, MTCNN, MediaPipe), Finacle API microservices, LDAP/2FA/E2E encryption, Celery sequential queues, and Botwit.ai (2024) omni-channel automation.'
     },
     {
       period: 'JAN 2017 — OCT 2020',
@@ -625,7 +625,7 @@ window.PORTFOLIO_DATA = {
   certifications: [
     { year: '2024', title: 'Advanced Pydantic & Data Validation', detail: 'Certified — type-safe API validation & schema engineering' },
     { year: '2024', title: 'FastAPI — The Complete Course (Beginner + Advanced)', detail: 'Certified — high-performance async Python microservices' },
-    { year: 'ONGOING', title: 'Specialized Engineering Learning', detail: 'Rust Programming · Microservices in Golang · Open-source OCR & ML library integration (DocTR, MMOCR, MTCNN, YOLOv5)' }
+    { year: 'ONGOING', title: 'Specialized Engineering Learning', detail: 'Rust Programming · Microservices in Golang · Open-source OCR & verification libraries (DocTR, Surya OCR, MMOCR, MediaPipe)' }
   ],
 
   guides: [
