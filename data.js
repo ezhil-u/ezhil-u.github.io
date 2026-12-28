@@ -1,6 +1,6 @@
 /**
  * Single Source of Truth — Ezhilarasan Udayakumar Portfolio Data
- * Lead Technologist · Fintech, AI/ML & Full-Stack Systems (10 Years)
+ * Lead Technologist · Fintech, Backend & Full-Stack Systems (10 Years)
  * Edit this file directly to update any profile, project, or resume entry.
  */
 
@@ -9,7 +9,7 @@ window.PORTFOLIO_DATA = {
     name: 'Ezhilarasan Udayakumar',
     shortName: 'Ezhilarasan U',
     monogram: 'EU',
-    role: 'Lead Technologist · Full-Stack & AI Systems Architect',
+    role: 'Lead Technologist · Fintech, Backend & Full-Stack Engineer',
     company: 'toCode.ai',
     brand: 'ezsnapps',
     experienceYears: '10 Years (Jan 2017 – Present)',
@@ -32,7 +32,7 @@ window.PORTFOLIO_DATA = {
     { value: '10', label: 'YEARS IN FINTECH', note: 'Jan 2017 – Present · toCode.ai' },
     { value: '600K+', label: 'CUSTOMERS ONBOARDED', note: 'Digid Digital Onboarding & Video KYC' },
     { value: '99.9%', label: 'PRODUCTION UPTIME', note: 'AWS EC2 · NGINX · Load Balancers' },
-    { value: '~30%', label: 'FRAUD REDUCTION', note: 'Multi-layer AI/ML & liveness checks' }
+    { value: '~30%', label: 'FRAUD REDUCTION', note: 'Integrated verification & liveness flows' }
   ],
 
   enterpriseProjects: [
@@ -41,7 +41,7 @@ window.PORTFOLIO_DATA = {
       index: 'E01',
       name: 'Digid — Digital Onboarding & Video KYC',
       category: 'enterprise',
-      categoryLabel: 'FINTECH · AI/ML · CORE BANKING',
+      categoryLabel: 'FINTECH · CORE BANKING · KYC',
       accent: '#e8204f',
       status: '2020 — PRESENT',
       url: 'https://www.linkedin.com/in/ezhil-u/',
@@ -71,10 +71,10 @@ window.PORTFOLIO_DATA = {
       solution:
         'Replaced Pytesseract with MMOCR + DocTR, introduced Celery sequential queues for stable AI inference, integrated Finacle CRM/CORE/SVS APIs via FastAPI + SOAP microservices, added LDAP/2FA/E2EE, refactored duplicated Django ORM into reusable OOP layers, and shipped correlation-ID logging saving 48 hours per application in debugging.',
       features: [
-        'Face detection & verification via MTCNN + InceptionResNetV1 matched against ID documents',
-        'Document OCR migrated from Pytesseract to MMOCR & DocTR for automated form filling',
-        'Anti-spoofing & liveness detection with DenseNet121 + SE-ResNeXt50',
-        'Proprietary signature verification system built using YOLOv5 + CycleGAN',
+        'Face detection & verification service integration using MTCNN + InceptionResNetV1',
+        'Document OCR upgraded from Pytesseract to MMOCR & DocTR open-source libraries',
+        'Anti-spoofing & liveness flow integration with DenseNet121 + SE-ResNeXt50',
+        'Assisted in integrating YOLOv5 + CycleGAN signature verification modules into production',
         'Finacle API client plugins: CRM (CIF), CORE (savings), SVS (signature/photo) via FastAPI + SOAP UI',
         'Enterprise security: LDAP, Two-Factor Authentication (2FA), and end-to-end payload/URL encryption',
         'Celery sequential task processing eliminating AI model runtime memory overload',
@@ -143,8 +143,8 @@ window.PORTFOLIO_DATA = {
       solution:
         'Developed a PDF reader and automated bank statement summarizer backed by AI expense categorization, plus iWish goal-tracking workflows with a cohesive mobile-first interface.',
       features: [
-        'AI expense categorization converting raw statements into one-click summaries',
-        'Built-in PDF reader and automated bank statement parser',
+        'PDF reader and bank statement parser (Camelot / PDF parsing) with baseline transaction categorization',
+        'Integrated Random Forest + one-hot encoding pipeline for expense summaries',
         'iWish goal tracking allowing users to set and hit personalized financial targets',
         'Led end-to-end UI development across Ionic mobile and Angular web clients'
       ],
@@ -194,9 +194,9 @@ window.PORTFOLIO_DATA = {
   highlights: [
     {
       index: '01',
-      title: 'Production AI/ML & vision pipelines',
+      title: 'Applied OCR & ML library integration',
       description:
-        'End-to-end deployment of computer vision models in fintech: MTCNN + InceptionResNetV1 for face matching, MMOCR + DocTR for document parsing, DenseNet121 + SE-ResNeXt50 for anti-spoofing, and YOLOv5 + CycleGAN for signature verification.'
+        'Hands-on taking open-source packages and pre-built ML modules (OpenCV, MMOCR, DocTR, MTCNN, YOLOv5, CycleGAN, Camelot/PDF parsers) and integrating, stabilizing, and shipping them inside production FastAPI/Django APIs.'
     },
     {
       index: '02',
@@ -234,7 +234,7 @@ window.PORTFOLIO_DATA = {
     { id: 'all', label: 'ALL (09)' },
     { id: 'platform', label: 'PLATFORM' },
     { id: 'business', label: 'SAAS & FINANCE' },
-    { id: 'ai-docs', label: 'AI & DOCUMENTS' },
+    { id: 'ai-docs', label: 'OCR & DOCUMENTS' },
     { id: 'creator', label: 'CREATOR & EDTECH' }
   ],
 
@@ -562,8 +562,8 @@ window.PORTFOLIO_DATA = {
     },
     {
       index: '03',
-      title: 'AI / ML & Vision',
-      items: ['OpenCV · PyTorch · TensorFlow', 'MTCNN & InceptionResNetV1', 'YOLOv5 & CycleGAN', 'MMOCR & DocTR', 'DenseNet121 + SE-ResNeXt50', 'SentenceTransformers']
+      title: 'Applied OCR & ML Integration',
+      items: ['OpenCV · MMOCR · DocTR', 'MTCNN & YOLOv5 (Integration)', 'CycleGAN & SentenceTransformers', 'Camelot & PDF Parsing', 'PyTorch / TensorFlow (Usage)', 'Random Forest (Baseline Pipelines)']
     },
     {
       index: '04',
@@ -598,7 +598,7 @@ window.PORTFOLIO_DATA = {
       title: 'Lead Technologist',
       org: 'toCode.ai · Chennai, India',
       detail:
-        'Architected and led Digid (Video KYC & Digital Onboarding) scaling to 600,000+ banking customers with ~30% estimated fraud reduction and 99.9% AWS uptime. Built multi-layer AI pipelines (MTCNN, MMOCR, DocTR, DenseNet121, YOLOv5, CycleGAN), Finacle API microservices, LDAP/2FA/E2E encryption, Celery sequential queues, and Botwit.ai (2024) omni-channel automation.'
+        'Architected and led Digid (Video KYC & Digital Onboarding) scaling to 600,000+ banking customers with ~30% estimated fraud reduction and 99.9% AWS uptime. Integrated open-source OCR & verification libraries (MTCNN, MMOCR, DocTR, DenseNet121, YOLOv5, CycleGAN), Finacle API microservices, LDAP/2FA/E2E encryption, Celery sequential queues, and Botwit.ai (2024) omni-channel automation.'
     },
     {
       period: 'JAN 2017 — OCT 2020',
@@ -625,7 +625,7 @@ window.PORTFOLIO_DATA = {
   certifications: [
     { year: '2024', title: 'Advanced Pydantic & Data Validation', detail: 'Certified — type-safe API validation & schema engineering' },
     { year: '2024', title: 'FastAPI — The Complete Course (Beginner + Advanced)', detail: 'Certified — high-performance async Python microservices' },
-    { year: 'ONGOING', title: 'Specialized Engineering Training', detail: 'Rust Programming · Microservices in Golang · Advanced AI/ML Model Training (MTCNN, YOLOv5, CycleGAN)' }
+    { year: 'ONGOING', title: 'Specialized Engineering Learning', detail: 'Rust Programming · Microservices in Golang · Open-source OCR & ML library integration (DocTR, MMOCR, MTCNN, YOLOv5)' }
   ],
 
   guides: [
