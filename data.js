@@ -23,6 +23,7 @@ window.PORTFOLIO_DATA = {
     github: 'https://github.com/ezhil-u',
     githubHandle: 'ezhil-u',
     linkedin: 'https://www.linkedin.com/in/ezhil-u/',
+    leetcode: 'https://leetcode.com/u/ezhil-u/',
     summary:
       'Lead Technologist and Full-Stack Developer with 10 years in fintech architecting and scaling AI-powered banking platforms from zero to 600,000+ onboarded customers — alongside building the independent ezsnapps product suite.'
   },
@@ -692,6 +693,7 @@ window.PORTFOLIO_DATA = {
   "phone": "+91 8489520653",
   "email": "nec0914014@gmail.com",
   "linkedin": "https://www.linkedin.com/in/ezhil-u/",
-  "github": "https://github.com/ezhil-u"
+  "github": "https://github.com/ezhil-u",
+  "leetcode": "https://leetcode.com/u/ezhil-u/"
 }`
 };
