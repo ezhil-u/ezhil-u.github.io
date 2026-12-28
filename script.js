@@ -102,7 +102,7 @@
           <div class="enterprise-row-body">
             <div class="enterprise-row-meta">
               <span class="index-badge index-badge--sm mono" style="--badge-color: ${escapeHtml(p.accent)}">${escapeHtml(p.index)}</span>
-              <span class="enterprise-row-org mono">TOCODE.AI · ${escapeHtml(p.status)}</span>
+              <span class="enterprise-row-org mono">TOCODE TECHNOLOGIES · ${escapeHtml(p.status)}</span>
             </div>
 
             <h3 class="enterprise-row-title">
@@ -123,6 +123,7 @@
               <button type="button" class="btn btn-primary mono enterprise-cta" data-open-project="${escapeHtml(p.id)}">
                 VIEW CASE STUDY <span aria-hidden="true">→</span>
               </button>
+              ${p.url && !p.url.includes('linkedin.com') ? `<a href="${escapeHtml(p.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary mono enterprise-cta">LIVE SITE ↗</a>` : ''}
             </div>
           </div>
         </article>`
@@ -391,8 +392,9 @@
         : '';
 
       const isEnterprise = p.category === 'enterprise';
+      const hasLiveProduct = p.url && !p.url.includes('linkedin.com');
       const primaryCta = isEnterprise
-        ? `<a href="#contact" class="btn btn-primary mono" id="dialog-discuss-btn">DISCUSS IN INTERVIEW →</a>`
+        ? `${hasLiveProduct ? `<a href="${escapeHtml(p.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary mono">VISIT PRODUCT ↗</a>` : ''}<a href="#contact" class="btn ${hasLiveProduct ? 'btn-secondary' : 'btn-primary'} mono" id="dialog-discuss-btn">DISCUSS IN INTERVIEW →</a>`
         : `<a href="${escapeHtml(p.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary mono">LAUNCH LIVE APP ↗</a>`;
 
       body.innerHTML = `
@@ -420,7 +422,7 @@
               </div>
               <div>
                 <span class="dialog-fact-label mono">${isEnterprise ? 'ORGANIZATION' : 'LIVE URL'}</span>
-                <span class="dialog-fact-val mono">${escapeHtml(isEnterprise ? 'toCode.ai' : p.url.replace(/^https?:\/\//, ''))}</span>
+                <span class="dialog-fact-val mono">${escapeHtml(isEnterprise ? 'TOCODE TECHNOLOGIES PRIVATE LIMITED' : p.url.replace(/^https?:\/\//, ''))}</span>
               </div>
             </div>
           </div>
