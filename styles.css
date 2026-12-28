@@ -27,7 +27,6 @@
   --font-display: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  --font-serif: 'Instrument Serif', Georgia, serif;
 
   /* Architectural Geometry */
   --container-max: 1240px;
@@ -526,7 +525,7 @@ code {
 .index-badge--sm {
   min-width: 20px;
   height: 20px;
-  font-size: 10px;
+  font-size: 11px;
   padding: 0 5px;
 }
 
@@ -672,7 +671,7 @@ code {
   padding: 12px 14px;
   background: var(--invert-bg);
   color: var(--invert-fg);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.09em;
   border-top: 1px solid var(--line);
@@ -708,7 +707,7 @@ code {
   margin: 0;
   font-family: var(--font-display);
   font-weight: 700;
-  font-stretch: 108%;
+  font-stretch: 114%;
   font-size: clamp(2.15rem, 4.4vw, 3.45rem);
   line-height: 1.05;
   letter-spacing: -0.028em;
@@ -735,7 +734,7 @@ code {
 
 .hero-lead strong {
   color: var(--ink-strong);
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .hero-copy .hero-actions {
@@ -824,7 +823,7 @@ code {
 
 .hero-specs {
   margin: 18px 0 0;
-  font-size: 10.5px;
+  font-size: 11px;
   letter-spacing: 0.1em;
   color: var(--faint);
 }
@@ -890,7 +889,7 @@ code {
   background: var(--bg-sunken);
   border: 1px solid var(--line);
   border-bottom: 0;
-  font-size: 10.5px;
+  font-size: 11px;
   letter-spacing: 0.08em;
   color: var(--muted);
 }
@@ -945,7 +944,7 @@ code {
   padding: 10px 14px;
   display: flex;
   justify-content: space-between;
-  font-size: 10.5px;
+  font-size: 11px;
   letter-spacing: 0.08em;
   background: rgba(16, 16, 20, 0.82);
   color: #f2f1ee;
@@ -988,7 +987,7 @@ code {
   align-items: center;
   gap: 8px;
   padding: 6px 8px;
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.06em;
   background: var(--glass);
@@ -1024,7 +1023,7 @@ code {
   margin: 0;
   font-family: var(--font-display);
   font-weight: 700;
-  font-stretch: 110%;
+  font-stretch: 114%;
   font-size: clamp(2rem, 4vw, 3.1rem);
   line-height: 1.06;
   letter-spacing: -0.028em;
@@ -1050,10 +1049,32 @@ code {
 }
 
 .enterprise-card {
+  position: relative;
   background: var(--bg-raised);
   display: flex;
   flex-direction: column;
-  transition: background 0.15s ease;
+  transition: background 0.2s ease;
+}
+
+.enterprise-card::before,
+.project-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--card-accent, var(--accent));
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.28s cubic-bezier(0.22, 0.61, 0.36, 1);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.enterprise-card:hover::before,
+.project-card:hover::before {
+  transform: scaleX(1);
 }
 
 .enterprise-card:hover {
@@ -1068,7 +1089,7 @@ code {
 }
 
 .enterprise-chip {
-  font-size: 9.5px;
+  font-size: 11px;
   letter-spacing: 0.05em;
   padding: 3px 7px;
   border: 1px solid var(--line);
@@ -1105,7 +1126,7 @@ code {
 }
 
 .cred-period {
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.08em;
   color: var(--accent-ink);
@@ -1306,7 +1327,7 @@ code {
 }
 
 .project-list-status {
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 0.08em;
   padding: 4px 8px;
   border: 1px solid var(--line);
@@ -1319,7 +1340,7 @@ code {
   align-items: center;
   justify-content: space-between;
   padding: 11px 28px;
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.1em;
   color: var(--faint);
@@ -1357,7 +1378,7 @@ code {
 }
 
 .guide-tag {
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.08em;
   color: var(--accent-ink);
@@ -1385,10 +1406,11 @@ code {
 }
 
 .project-card {
+  position: relative;
   background: var(--bg-raised);
   display: flex;
   flex-direction: column;
-  transition: background 0.15s ease;
+  transition: background 0.2s ease;
 }
 
 .project-card:hover {
@@ -1412,7 +1434,7 @@ code {
 }
 
 .project-cat {
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 0.08em;
   color: var(--faint);
   overflow: hidden;
@@ -1421,7 +1443,7 @@ code {
 }
 
 .project-status {
-  font-size: 9.5px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.08em;
   padding: 3px 7px;
@@ -1491,7 +1513,7 @@ code {
 
 .project-metric {
   margin-top: 4px;
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.07em;
   color: var(--accent-ink);
@@ -1695,7 +1717,7 @@ code {
 }
 
 .spec-copy-btn {
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.08em;
   padding: 5px 10px;
@@ -1729,7 +1751,7 @@ code {
 
 .spec-note-eyebrow {
   margin: 0;
-  font-size: 10.5px;
+  font-size: 11px;
   letter-spacing: 0.1em;
   color: var(--accent-ink);
   font-weight: 600;
@@ -1754,7 +1776,7 @@ code {
 
 .spec-note-meta {
   margin-top: 8px;
-  font-size: 10.5px;
+  font-size: 11px;
   letter-spacing: 0.08em;
   color: var(--faint);
   display: flex;
@@ -1856,7 +1878,7 @@ code {
 }
 
 .contact-key {
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 0.09em;
   color: var(--faint);
 }
@@ -1878,7 +1900,7 @@ code {
 }
 
 .mini-copy-btn {
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.08em;
   padding: 4px 8px;
@@ -1919,7 +1941,7 @@ code {
 }
 
 .form-hint {
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 0.06em;
   color: var(--faint);
 }
@@ -1931,7 +1953,7 @@ code {
 }
 
 .form-field label {
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.08em;
   color: var(--muted);
@@ -2032,7 +2054,7 @@ code {
 
 .footer-col-title {
   margin: 0 0 16px;
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.1em;
   color: var(--faint);
@@ -2066,7 +2088,7 @@ code {
   justify-content: space-between;
   gap: 12px;
   padding: 18px 24px;
-  font-size: 10.5px;
+  font-size: 11px;
   letter-spacing: 0.09em;
   color: var(--faint);
 }
@@ -2131,7 +2153,7 @@ code {
 .dialog-nav-btn,
 .dialog-close-btn {
   padding: 14px 14px;
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.08em;
   border-left: 1px solid var(--line);
@@ -2218,7 +2240,7 @@ code {
 
 .dialog-fact-label {
   display: block;
-  font-size: 9.5px;
+  font-size: 11px;
   letter-spacing: 0.08em;
   color: var(--faint);
 }
@@ -2254,7 +2276,7 @@ code {
 
 .dialog-impact-lbl {
   display: block;
-  font-size: 10.5px;
+  font-size: 11px;
   letter-spacing: 0.06em;
   color: var(--muted);
   margin-top: 4px;
@@ -2326,7 +2348,7 @@ code {
 }
 
 .dialog-tag {
-  font-size: 10.5px;
+  font-size: 11px;
   letter-spacing: 0.06em;
   padding: 4px 8px;
   border: 1px solid var(--line);
@@ -2362,24 +2384,97 @@ code {
   display: none;
 }
 
-/* Subtle Scroll Reveal */
+/* Subtle Swiss Editorial Motion — Zero Libraries */
+.theme-transition,
+.theme-transition body,
+.theme-transition .topbar,
+.theme-transition .section-bar,
+.theme-transition .band,
+.theme-transition .frame-main,
+.theme-transition .kpi-cell,
+.theme-transition .enterprise-card,
+.theme-transition .highlight-cell,
+.theme-transition .project-card,
+.theme-transition .project-list-row,
+.theme-transition .stack-col,
+.theme-transition .timeline-row,
+.theme-transition .cred-col,
+.theme-transition .guide-row,
+.theme-transition .contact-row,
+.theme-transition .footer,
+.theme-transition .btn-secondary,
+.theme-transition .filter-bar,
+.theme-transition .view-toggle {
+  transition: background-color 0.32s ease, color 0.32s ease, border-color 0.32s ease !important;
+}
+
+/* Crisp hairline rule draw-in on section sub-header bars */
+.section-bar {
+  overflow: hidden;
+}
+
+.section-bar::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: var(--ink-strong);
+  opacity: 0.28;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.65s cubic-bezier(0.22, 0.61, 0.36, 1);
+  pointer-events: none;
+}
+
+.section-bar.is-drawn::after {
+  transform: scaleX(1);
+}
+
+/* Gentle blur-fade reveal with optional sibling stagger */
 .reveal {
   opacity: 0;
   transform: translateY(14px);
-  transition: opacity 0.45s ease, transform 0.45s ease;
+  filter: blur(3px);
+  transition: opacity 0.45s cubic-bezier(0.22, 0.61, 0.36, 1),
+              transform 0.45s cubic-bezier(0.22, 0.61, 0.36, 1),
+              filter 0.45s cubic-bezier(0.22, 0.61, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
 }
 
 .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
+  filter: blur(0);
+}
+
+/* Subtle dialog open entrance */
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.case-dialog[open] {
+  animation: dialog-in 0.22s cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .reveal { opacity: 1; transform: none; transition: none; }
+  .reveal { opacity: 1; transform: none; filter: none; transition: none; }
+  .section-bar::after { transform: scaleX(1); transition: none; }
+  .enterprise-card::before,
+  .project-card::before { transition: none; }
+  .case-dialog[open] { animation: none; }
   .project-media-btn img,
   .mini-preview img,
-  .ruler-marker { transition: none; }
+  .portrait-img { transition: none; }
 }
 
 /* ==========================================================================

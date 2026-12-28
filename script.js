@@ -49,10 +49,12 @@
 
     btn.addEventListener('click', () => {
       const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.classList.add('theme-transition');
       applyTheme(next);
       try {
         localStorage.setItem(THEME_KEY, next);
       } catch (_) {}
+      setTimeout(() => document.documentElement.classList.remove('theme-transition'), 380);
     });
   }
 
@@ -87,7 +89,7 @@
     grid.innerHTML = data.enterpriseProjects
       .map(
         (p) => `
-        <article class="enterprise-card reveal" data-project-id="${escapeHtml(p.id)}">
+        <article class="enterprise-card reveal" style="--card-accent: ${escapeHtml(p.accent)}" data-project-id="${escapeHtml(p.id)}">
           <div class="project-card-top">
             <div class="project-card-id">
               <span class="index-badge index-badge--sm mono" style="--badge-color: ${escapeHtml(p.accent)}">${escapeHtml(p.index)}</span>
@@ -258,7 +260,7 @@
       .map((project) => {
         const isSoon = project.status === 'COMING SOON';
         return `
-        <article class="project-card" data-project-id="${escapeHtml(project.id)}">
+        <article class="project-card" style="--card-accent: ${escapeHtml(project.accent)}" data-project-id="${escapeHtml(project.id)}">
           <div class="project-card-top">
             <div class="project-card-id">
               <span class="index-badge index-badge--sm mono" style="--badge-color: ${escapeHtml(project.accent)}">${escapeHtml(project.index)}</span>
@@ -581,12 +583,21 @@
    * -------------------------------------------------------------------- */
   function initReveal() {
     const targets = document.querySelectorAll('.reveal');
-    if (!targets.length) return;
+    const bars = document.querySelectorAll('.section-bar');
+    if (!targets.length && !bars.length) return;
+
+    // Assign gentle sibling stagger inside grid containers
+    document.querySelectorAll('.enterprise-grid, .highlights-grid, .stack-grid, .timeline-list').forEach((grid) => {
+      Array.from(grid.querySelectorAll('.reveal')).forEach((el, idx) => {
+        el.style.setProperty('--reveal-delay', `${Math.min(idx * 55, 220)}ms`);
+      });
+    });
 
     const prefersReduced =
       window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (prefersReduced || !('IntersectionObserver' in window)) {
       targets.forEach((el) => el.classList.add('is-visible'));
+      bars.forEach((bar) => bar.classList.add('is-drawn'));
       return;
     }
 
@@ -594,15 +605,20 @@
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
+            if (entry.target.classList.contains('section-bar')) {
+              entry.target.classList.add('is-drawn');
+            } else {
+              entry.target.classList.add('is-visible');
+            }
             observer.unobserve(entry.target);
           }
         });
       },
-      { threshold: 0.1, rootMargin: '0px 0px -30px 0px' }
+      { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
     );
 
     targets.forEach((el) => observer.observe(el));
+    bars.forEach((bar) => observer.observe(bar));
   }
 
   /* ----------------------------------------------------------------------
