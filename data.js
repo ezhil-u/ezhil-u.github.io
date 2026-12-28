@@ -617,9 +617,21 @@ window.PORTFOLIO_DATA = {
   ],
 
   education: [
-    { period: '2024 — 2025', degree: 'Master of Business Administration (MBA)', school: 'Annamalai University, Chennai' },
-    { period: '2017 — 2019', degree: 'Bachelor of Computer Applications (BCA)', school: 'Annamalai University, Chennai' },
-    { period: '2014 — 2017', degree: 'Diploma in Information Technology', school: 'Nettur Technical Training Foundation (NTTF), Bangalore' }
+    {
+      period: '2024 — 2025',
+      degree: 'MBA – Systems',
+      school: 'Annamalai University, Centre for Distance and Online Education (CDOE), Tamil Nadu.'
+    },
+    {
+      period: '2017 — 2019',
+      degree: 'BCA – Bachelor of Computer Applications',
+      school: 'Annamalai University, Directorate of Distance Education (DDE), Tamil Nadu.'
+    },
+    {
+      period: '2014 — 2017',
+      degree: 'Diploma in Information Technology',
+      school: 'Nettur Technical Training Foundation (NTTF), Bangalore.'
+    }
   ],
 
   certifications: [
